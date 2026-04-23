@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<!--
+  Copyright (c) 2026 Nexus Luma. All rights reserved.
+  This project, its design, layout, branding treatment, and associated source files are copyright protected.
+  Design owner: Nexus Luma.
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Honest Roofers — Our Story</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  --gold: #c8a96e;
+  --cream: #f5f5f7;
+  --w70: rgba(255,255,255,0.70);
+  --w40: rgba(255,255,255,0.40);
+  --w15: rgba(255,255,255,0.15);
+  --w08: rgba(255,255,255,0.08);
+  --ease: cubic-bezier(0.25, 0.1, 0.25, 1.0);
+  --expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ── CTA button ── */
+.hr-cta {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 14px 30px;
+  background: #1d1d1f; color: var(--cream);
+  border: none; border-radius: 980px;
+  font-family: var(--font); font-size: 15px; font-weight: 400;
+  letter-spacing: -0.01em; cursor: pointer;
+  transition: background .25s var(--ease), transform .18s var(--ease);
+  -webkit-font-smoothing: antialiased;
+}
+.hr-cta:hover { background: #3a3a3c; transform: scale(1.02); }
+.hr-cta:active { transform: scale(0.97); }
+.hr-cta-arrow {
+  width: 22px; height: 22px; border-radius: 50%;
+  background: var(--w15); display: flex; align-items: center;
+  justify-content: center; font-size: 12px;
+  transition: transform .25s var(--ease);
+}
+.hr-cta:hover .hr-cta-arrow { transform: translateX(2px); }
+
+/* ── Museum overlay ── */
+#hr-museum {
+  display: none; position: fixed; inset: 0; z-index: 99999;
+  background: #000; overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+#hr-museum.open { display: block; }
+
+/* ── Intro ── */
+#hr-intro {
+  position: absolute; inset: 0; z-index: 60;
+  background: #000;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  text-align: center; padding: 40px;
+  transition: opacity .9s var(--expo), transform .9s var(--expo);
+}
+#hr-intro.out { opacity: 0; transform: scale(1.04); pointer-events: none; }
+
+.i-label {
+  font-family: var(--font); font-size: 11px; font-weight: 600;
+  letter-spacing: .12em; text-transform: uppercase; color: var(--gold);
+  margin-bottom: 28px;
+  opacity: 0; animation: up .8s var(--expo) .2s forwards;
+}
+.i-head {
+  font-family: var(--font); font-size: clamp(2.8rem,7vw,6.5rem);
+  font-weight: 600; letter-spacing: -.04em; line-height: 1.0;
+  color: var(--cream); margin-bottom: 16px;
+  opacity: 0; animation: up .9s var(--expo) .4s forwards;
+}
+.i-head em {
+  font-style: normal;
+  background: linear-gradient(135deg, #c8a96e, #e8c98e, #c8a96e);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+}
+.i-sub {
+  font-family: var(--font); font-size: 17px; font-weight: 300;
+  letter-spacing: -.01em; color: var(--w40); margin-bottom: 44px;
+  opacity: 0; animation: up .9s var(--expo) .55s forwards;
+}
+.i-btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 13px 28px; background: var(--gold);
+  color: #000; border: none; border-radius: 980px;
+  font-family: var(--font); font-size: 15px; font-weight: 500;
+  letter-spacing: -.01em; cursor: pointer;
+  opacity: 0; animation: up .9s var(--expo) .7s forwards;
+  transition: transform .2s var(--ease), filter .2s;
+}
+.i-btn:hover { transform: scale(1.04); filter: brightness(1.08); }
+.i-btn:active { transform: scale(0.97); }
+
+@keyframes up {
+  from { opacity:0; transform: translateY(24px); }
+  to   { opacity:1; transform: translateY(0); }
+}
+
+/* ── Progress bar ── */
+#hr-prog {
+  position: fixed; top: 0; left: 0; right: 0;
+  z-index: 200; height: 2px; background: var(--w08);
+}
+#hr-prog-fill {
+  height: 100%; background: var(--gold);
+  transition: width .7s var(--expo);
+}
+
+/* ── Top bar ── */
+#hr-bar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  padding: 24px 40px;
+  display: flex; align-items: center; justify-content: space-between;
+  background: linear-gradient(to bottom, rgba(0,0,0,.65) 0%, transparent 100%);
+}
+@media (max-width:640px) { #hr-bar { padding: 20px 24px; } }
+.bar-logo-row { display: flex; align-items: center; gap: 10px; }
+.bar-logo { width: 38px; height: 38px; object-fit: contain; display: block; flex-shrink: 0; }
+.bar-brand { font-family: var(--font); font-size: 14px; font-weight: 500; letter-spacing: -.02em; color: var(--cream); }
+.bar-sub   { font-family: var(--font); font-size: 11px; font-weight: 400; color: var(--w40); letter-spacing: .01em; margin-top: 2px; }
+.close-btn {
+  width: 32px; height: 32px; border-radius: 50%;
+  background: var(--w08); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  border: none; color: var(--cream); font-size: 14px;
+  display: flex; align-items: center; justify-content: center; cursor: pointer;
+  transition: background .2s var(--ease), transform .2s var(--ease);
+}
+.close-btn:hover { background: var(--w15); transform: scale(1.1); }
+.close-btn:active { transform: scale(.93); }
+
+/* ── Slides ── */
+.museum-track { position: absolute; inset: 0; }
+
+.slide {
+  position: absolute; inset: 0;
+  opacity: 0; pointer-events: none; will-change: opacity;
+}
+.slide.on { opacity: 1; pointer-events: all; }
+
+.s-bg {
+  position: absolute; inset: 0;
+  background-size: cover; background-position: center;
+  transform: scale(1.06);
+  transition: transform 9s var(--ease);
+  will-change: transform;
+}
+.slide.on .s-bg { transform: scale(1.0); }
+
+.s-grad {
+  position: absolute; inset: 0;
+  background:
+    linear-gradient(to top, rgba(0,0,0,.95) 0%, rgba(0,0,0,.5) 32%, rgba(0,0,0,0) 62%),
+    linear-gradient(to right, rgba(0,0,0,.25) 0%, transparent 55%);
+}
+
+/* Flash layer for crisp cut transition */
+.s-flash {
+  position: absolute; inset: 0; z-index: 10;
+  background: #000; opacity: 0; pointer-events: none;
+}
+
+/* Content */
+.s-content {
+  position: absolute; bottom: 0; left: 0;
+  padding: 0 64px 72px; max-width: 660px;
+}
+@media (max-width:640px) { .s-content { padding: 0 28px 90px; max-width: 100%; } }
+
+.s-chapter {
+  font-family: var(--font); font-size: 11px; font-weight: 600;
+  letter-spacing: .1em; text-transform: uppercase; color: var(--gold);
+  margin-bottom: 12px;
+  opacity: 0; transform: translateY(16px);
+  transition: opacity .55s var(--expo) .22s, transform .55s var(--expo) .22s;
+}
+.slide.on .s-chapter { opacity:1; transform:translateY(0); }
+
+.s-title {
+  font-family: var(--font); font-size: clamp(2rem, 5.5vw, 4.4rem);
+  font-weight: 600; letter-spacing: -.035em; line-height: 1.05;
+  color: var(--cream); margin-bottom: 6px;
+  opacity: 0; transform: translateY(20px);
+  transition: opacity .65s var(--expo) .34s, transform .65s var(--expo) .34s;
+}
+.slide.on .s-title { opacity:1; transform:translateY(0); }
+
+.s-loc {
+  font-family: var(--font); font-size: 13px; font-weight: 400;
+  letter-spacing: .02em; color: var(--w40); margin-bottom: 20px;
+  opacity: 0; transform: translateY(12px);
+  transition: opacity .55s var(--expo) .44s, transform .55s var(--expo) .44s;
+}
+.slide.on .s-loc { opacity:1; transform:translateY(0); }
+
+.s-rule {
+  width: 30px; height: 1px; background: var(--gold); margin-bottom: 18px;
+  opacity: 0; transform: scaleX(0); transform-origin: left;
+  transition: opacity .4s var(--expo) .52s, transform .4s var(--expo) .52s;
+}
+.slide.on .s-rule { opacity:1; transform:scaleX(1); }
+
+.s-body {
+  font-family: var(--font); font-size: clamp(13px,1.5vw,15px);
+  font-weight: 300; letter-spacing: -.005em; line-height: 1.7;
+  color: var(--w70);
+  opacity: 0; transform: translateY(12px);
+  transition: opacity .6s var(--expo) .62s, transform .6s var(--expo) .62s;
+}
+.slide.on .s-body { opacity:1; transform:translateY(0); }
+
+/* ── Counter ── */
+#hr-counter {
+  position: fixed; bottom: 36px; left: 44px; z-index: 100;
+  font-family: var(--font); font-size: 11px; font-weight: 500;
+  letter-spacing: .05em; color: var(--w40);
+}
+.ctr-big {
+  display: block; font-size: 22px; font-weight: 200;
+  letter-spacing: -.02em; color: var(--cream); line-height: 1;
+}
+@media (max-width:640px) { #hr-counter { display:none; } }
+
+/* ── Dots ── */
+#hr-dots {
+  position: fixed; bottom: 38px; left: 50%; transform: translateX(-50%);
+  z-index: 100; display: flex; gap: 8px; align-items: center;
+}
+.dot {
+  width: 5px; height: 5px; border-radius: 50%;
+  background: var(--w15); border: none; cursor: pointer; padding: 0;
+  transition: background .3s var(--ease), transform .3s var(--ease);
+}
+.dot.on { background: var(--gold); transform: scale(1.6); }
+
+/* ── Nav arrows ── */
+#hr-nav {
+  position: fixed; bottom: 28px; right: 44px; z-index: 100;
+  display: flex; gap: 10px;
+}
+@media (max-width:640px) { #hr-nav { right: 24px; bottom: 24px; } }
+.nav-btn {
+  width: 40px; height: 40px; border-radius: 50%;
+  background: var(--w08); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  border: none; color: var(--cream); font-size: 16px;
+  display: flex; align-items: center; justify-content: center; cursor: pointer;
+  transition: background .2s var(--ease), transform .18s var(--ease), opacity .2s;
+}
+.nav-btn:hover { background: var(--w15); transform: scale(1.08); }
+.nav-btn:active { transform: scale(.93); }
+.nav-btn:disabled { opacity: .2; pointer-events: none; }
+</style>
+</head>
+<body style="background:#111;min-height:100vh;display:flex;align-items:center;justify-content:center;">
+
+<!-- ── CTA (embed this on your site) ── -->
+<button class="hr-cta" onclick="openMuseum()">
+  <span>Explore Our Story</span>
+  <span class="hr-cta-arrow">›</span>
+</button>
+
+<!-- ── Museum ── -->
+<div id="hr-museum">
+
+  <div id="hr-prog"><div id="hr-prog-fill"></div></div>
+
+  <div id="hr-bar" style="display:none">
+    <div class="bar-logo-row">
+      <img class="bar-logo" src="assets/images/Hat%20Logo.webp" alt="Honest Roofers logo">
+      <div>
+        <div class="bar-brand">Honest Roofers</div>
+        <div class="bar-sub">Veteran Owned · Myrtle Beach, SC · 843-455-9044</div>
+      </div>
+    </div>
+    <button class="close-btn" onclick="closeMuseum()">✕</button>
+  </div>
+
+  <div id="hr-intro">
+    <div class="i-label">Honest Roofers · Myrtle Beach</div>
+    <h1 class="i-head">Built with<br><em>Integrity</em></h1>
+    <p class="i-sub">Eleven chapters. One promise.</p>
+    <button class="i-btn" onclick="startExp()">Begin the Tour &nbsp;›</button>
+  </div>
+
+  <div class="museum-track" id="hr-track" style="display:none"></div>
+
+  <div id="hr-counter" style="display:none">
+    <span class="ctr-big" id="ctr-n">01</span>
+    <span id="ctr-t">/ 11</span>
+  </div>
+
+  <div id="hr-dots" style="display:none"></div>
+
+  <div id="hr-nav" style="display:none">
+    <button class="nav-btn" id="btn-p" onclick="go(cur-1)">←</button>
+    <button class="nav-btn" id="btn-n" onclick="go(cur+1)">→</button>
+  </div>
+
+</div>
+
+<script>
+const img1 = "assets/images/museum/img1.webp";
+const img2 = "assets/images/museum/img2.webp";
+const img3 = "assets/images/museum/img3.webp";
+const img4 = "assets/images/museum/img4.webp";
+const img5 = "assets/images/museum/img5.webp";
+const img6 = "assets/images/museum/img6.webp";
+const img7 = "assets/images/museum/img7.webp";
+const img8 = "assets/images/museum/img8.webp";
+const img9 = "assets/images/museum/img9.webp";
+const img10 = "assets/images/museum/img10.webp";
+const img11 = "assets/images/museum/img11.webp";
+
+const SLIDES = [
+  {img:img1,chapter:"Chapter I",title:"The Teardown",loc:"Myrtle Beach, SC",body:"No shortcuts. No layering over old problems. Every great roof starts the same way — stripped to bare decking, every surface inspected, every issue fixed before a single shingle is set."},{img:img2,chapter:"Chapter II",title:"Craftsmen in Motion",loc:"The Carolinas",body:"Three roofers moving as one — each reading the next move before it happens. This is what years of work builds. Not just skill, but instinct."},{img:img3,chapter:"Chapter III",title:"Before",loc:"A Coastal Home",body:"Salt air. Coastal sun. Hurricane season. A home this beautiful deserves a roof built to outlast all of it. This is the moment we show up — when a roof needs more than a patch."},{img:img4,chapter:"Chapter IV",title:"After",loc:"Same Home — New Roof",body:"The transformation lives in the details. Cleaner lines, tighter seams, shingles built to hold through whatever the Atlantic throws at them. Same home. New standard."},{img:img5,chapter:"Chapter V",title:"The Final Push",loc:"Myrtle Beach, SC",body:"GAF Pinnacle shingles laid course by course, from ridge to eave. Every nail placed with purpose. This is the kind of precision that keeps families dry for the next twenty years."},{img:img6,chapter:"Chapter VI",title:"The Sign",loc:"Veteran Owned · SC",body:"When you see this sign in a lawn on the Grand Strand, it means one thing — the job is finished, and finished honestly. We stand behind every roof we touch."},{img:img7,chapter:"Chapter VII",title:"Our Promise on Wheels",loc:"Licensed · Insured · Bonded",body:"Veteran-owned and operated. We put our name on the truck, the yard sign, and every roof we touch. That's not a marketing decision — that's accountability."},{img:img8,chapter:"Chapter VIII",title:"One Day",loc:"Sunrise to Sunset",body:"A new roof in less than a day. From bare decking to finished ridge cap before the sun went down. Speed without compromise — that's the Honest Roofers standard."},{img:img9,chapter:"Chapter IX",title:"All Hands",loc:"Conway, SC",body:"Six crew members. One roof. Perfect coordination. This is the scale we bring to every job — whether it's a cottage or a full estate on the Carolina coast."},{img:img10,chapter:"Chapter X",title:"Done Right",loc:"The Honest Difference",body:"A clean roof. A proud home. A family that sleeps soundly through the next storm. The Honest Roofers sign in the yard means one thing: the job is finished right."},{img:img11,chapter:"Chapter XI",title:"Up Close",loc:"Myrtle Beach, SC",body:"At this height, the details matter most. Tools, hands, and years of experience — all focused on a single goal. Getting it right the first time, every time."}
+];
+
+let cur = 0, busy = false;
+const MS = 680;
+
+function buildSlides() {
+  const track = document.getElementById('hr-track');
+  track.innerHTML = '';
+  SLIDES.forEach((s,i) => {
+    const el = document.createElement('div');
+    el.className = 'slide' + (i===0?' on':'');
+    el.id = 's'+i;
+    el.dataset.bg = s.img;
+    el.innerHTML = `
+      <div class="s-bg"></div>
+      <div class="s-grad"></div>
+      <div class="s-flash" id="f${i}"></div>
+      <div class="s-content">
+        <div class="s-chapter">${s.chapter}</div>
+        <h2 class="s-title">${s.title}</h2>
+        <div class="s-loc">${s.loc}</div>
+        <div class="s-rule"></div>
+        <p class="s-body">${s.body}</p>
+      </div>`;
+    track.appendChild(el);
+  });
+}
+
+function ensureSlideImage(index) {
+  if (index < 0 || index >= SLIDES.length) return;
+  const slide = document.getElementById('s'+index);
+  const bg = slide?.querySelector('.s-bg');
+  if (!slide || !bg || bg.dataset.loaded) return;
+  bg.style.backgroundImage = `url(${slide.dataset.bg})`;
+  bg.dataset.loaded = 'true';
+}
+
+function warmNearbySlides(index) {
+  ensureSlideImage(index);
+  ensureSlideImage(index + 1);
+  ensureSlideImage(index - 1);
+}
+
+function buildDots() {
+  const d = document.getElementById('hr-dots');
+  d.innerHTML = '';
+  SLIDES.forEach((_,i) => {
+    const b = document.createElement('button');
+    b.className = 'dot'+(i===0?' on':'');
+    b.onclick = ()=>go(i);
+    d.appendChild(b);
+  });
+}
+
+function showUI() {
+  ['hr-bar','hr-track','hr-counter','hr-dots','hr-nav']
+    .forEach(id => document.getElementById(id).style.display='');
+  sync();
+}
+
+function sync() {
+  const total = SLIDES.length;
+  document.getElementById('hr-prog-fill').style.width = ((cur+1)/total*100)+'%';
+  document.getElementById('ctr-n').textContent = String(cur+1).padStart(2,'0');
+  document.getElementById('ctr-t').textContent = '/ '+String(total).padStart(2,'0');
+  document.querySelectorAll('.dot').forEach((d,i)=>d.classList.toggle('on',i===cur));
+  document.getElementById('btn-p').disabled = cur===0;
+  document.getElementById('btn-n').disabled = cur===SLIDES.length-1;
+}
+
+function go(next) {
+  if(busy || next===cur || next<0 || next>=SLIDES.length) return;
+  busy = true;
+  warmNearbySlides(next);
+  const flash = document.getElementById('f'+next);
+  // Instant black
+  flash.style.transition = 'none';
+  flash.style.opacity = '1';
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{
+    document.getElementById('s'+cur).classList.remove('on');
+    document.getElementById('s'+next).classList.add('on');
+    flash.style.transition = `opacity ${MS}ms cubic-bezier(0.16,1,0.3,1)`;
+    flash.style.opacity = '0';
+    cur = next;
+    sync();
+    setTimeout(()=>busy=false, MS+80);
+  }));
+}
+
+function openMuseum() {
+  document.getElementById('hr-museum').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function startExp() {
+  buildSlides(); buildDots(); showUI();
+  warmNearbySlides(0);
+  document.getElementById('hr-intro').classList.add('out');
+}
+
+function closeMuseum() {
+  const m = document.getElementById('hr-museum');
+  m.style.transition = 'opacity .4s ease'; m.style.opacity = '0';
+  setTimeout(()=>{
+    m.classList.remove('open'); m.style.opacity=''; m.style.transition='';
+    document.body.style.overflow = '';
+    cur=0;
+    document.getElementById('hr-intro').classList.remove('out');
+    ['hr-bar','hr-track','hr-counter','hr-dots','hr-nav']
+      .forEach(id=>document.getElementById(id).style.display='none');
+  },420);
+}
+
+document.addEventListener('keydown', e=>{
+  if(!document.getElementById('hr-museum').classList.contains('open')) return;
+  if(e.key==='ArrowRight') go(cur+1);
+  if(e.key==='ArrowLeft')  go(cur-1);
+  if(e.key==='Escape')     closeMuseum();
+});
+
+let tx=0;
+const m = document.getElementById('hr-museum');
+m.addEventListener('touchstart', e=>{ tx=e.touches[0].clientX; },{passive:true});
+m.addEventListener('touchend',   e=>{
+  const dx = e.changedTouches[0].clientX - tx;
+  if(Math.abs(dx)>50) dx<0 ? go(cur+1) : go(cur-1);
+},{passive:true});
+</script>
+</body>
+</html>

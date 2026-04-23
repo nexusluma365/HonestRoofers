@@ -1,0 +1,3030 @@
+<!DOCTYPE html>
+<!--
+  Copyright (c) 2026 Nexus Luma. All rights reserved.
+  This project, its design, layout, branding treatment, and associated source files are copyright protected.
+  Design owner: Nexus Luma.
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Honest Roofers | Free Roof Inspection – Myrtle Beach, SC</title>
+<meta name="keywords" content="Roofing Company Near me, Website Designer Near Me, Nexus Luma, Nexus Luma Website Design, Best Web Designer Near Me, Dream Jobs">
+<meta name="author" content="Nexus Luma">
+<meta name="robots" content="index, follow">
+
+<!-- Apple SF Pro font stack — no external dependency -->
+<style>
+  @font-face { font-family: "SF Pro Display"; src: local("-apple-system"); }
+  @font-face { font-family: "SF Pro Text";    src: local("-apple-system"); }
+</style>
+<link rel="preload" as="image" href="assets/ChatGPT%20Image%20Apr%2023,%202026,%2010_49_30%20AM.webp">
+
+<style>
+/* ═══════════════════════════════════════════
+   TOKENS
+═══════════════════════════════════════════ */
+:root {
+  --blue:       #1a56db;
+  --blue-dark:  #0d3d9e;
+  --blue-deep:  #0a2a6e;
+  --blue-light: #4175f5;
+  --blue-pale:  #e8effe;
+  --blue-mist:  #f0f4ff;
+  --white:      #ffffff;
+  --off:        #f7f9fc;
+  --line:       #e2e8f6;
+  --text:       #0f1c35;
+  --muted:      #6b7fa3;
+  --radius:     16px;
+  --shadow-sm:  0 2px 12px rgba(26,86,219,.08);
+  --shadow:     0 8px 40px rgba(26,86,219,.12);
+  --shadow-lg:  0 24px 80px rgba(26,86,219,.18);
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:"SF Pro Text",-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;color:var(--text);background:var(--white);overflow-x:hidden;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3{font-family:"SF Pro Display",-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;line-height:1.1}
+img{max-width:100%;display:block}
+button,input,select,textarea{font:inherit}
+button{touch-action:manipulation}
+a,button{-webkit-tap-highlight-color:transparent}
+[id]{scroll-margin-top:92px}
+.btn-white,.btn-blue,.tb-cta,.sticky-cta{min-height:48px}
+.funnel-step:not(#step1):not(#step2),#whyChooseUs,footer{content-visibility:auto;contain-intrinsic-size:1px 960px}
+a:focus-visible,button:focus-visible,.rail-dot:focus-visible{outline:3px solid rgba(65,117,245,.35);outline-offset:3px}
+
+/* ═══════════════════════════════════════════
+   FUNNEL TOPBAR (minimal – no nav)
+═══════════════════════════════════════════ */
+.topbar{
+  position:fixed;top:0;left:0;right:0;z-index:900;
+  background:#000;
+  border-bottom:1px solid rgba(255,255,255,.12);
+  height:58px;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 5%;
+  transition:box-shadow .3s;
+}
+.topbar.shadow{box-shadow:0 8px 28px rgba(0,0,0,.24)}
+.tb-logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.tb-icon{
+  width:40px;height:40px;border-radius:8px;
+  display:block;object-fit:contain;flex-shrink:0
+}
+.tb-name{font-family:"SF Pro Display",-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;font-size:1rem;color:#fff;line-height:1.1}
+.tb-sub{font-size:.6rem;font-family:"SF Pro Text",-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;color:rgba(255,255,255,.58);letter-spacing:1.5px;text-transform:uppercase}
+.tb-right{display:flex;align-items:center;gap:14px}
+.tb-right,.tb-logo{min-width:0}
+.tb-phone{font-size:.85rem;font-weight:600;color:#fff;text-decoration:none}
+.tb-cta{
+  background:var(--blue);color:#fff;border:none;
+  padding:9px 20px;border-radius:8px;font-size:.82rem;font-weight:700;
+  cursor:pointer;font-family:"SF Pro Text",-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;transition:background-color .2s ease,transform .2s ease,box-shadow .2s ease;white-space:nowrap
+}
+.tb-cta:hover{background:var(--blue-dark);transform:translateY(-1px)}
+
+/* ═══════════════════════════════════════════
+   FUNNEL PROGRESS RAIL (right side)
+═══════════════════════════════════════════ */
+.progress-rail{
+  position:fixed;right:20px;top:50%;transform:translateY(-50%);
+  z-index:800;display:flex;flex-direction:column;align-items:center;gap:8px
+}
+.rail-dot{
+  width:9px;height:9px;border-radius:50%;
+  border:2px solid var(--line);background:transparent;
+  cursor:pointer;transition:background-color .25s ease,border-color .25s ease,transform .25s ease;position:relative
+}
+.rail-dot.active{background:var(--blue);border-color:var(--blue);transform:scale(1.3)}
+.rail-dot.done{background:var(--blue-pale);border-color:var(--blue)}
+.rail-line{width:1px;height:24px;background:var(--line)}
+.rail-tooltip{
+  display:none;position:absolute;right:18px;top:50%;transform:translateY(-50%);
+  background:var(--blue-deep);color:#fff;font-size:.7rem;padding:4px 10px;
+  border-radius:6px;white-space:nowrap;font-family:"SF Pro Text",-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif
+}
+.rail-dot:hover .rail-tooltip{display:block}
+
+/* ═══════════════════════════════════════════
+   STEP SECTIONS
+═══════════════════════════════════════════ */
+.funnel-step{
+  min-height:100vh;display:flex;align-items:center;
+  padding:110px 5% 80px;position:relative;overflow:hidden
+}
+.funnel-step:last-of-type{padding-bottom:112px}
+.step-inner{max-width:900px;margin:0 auto;width:100%}
+.step-inner.wide{max-width:1160px}
+#heroTestimonials > *,
+#knowledgeBase > *,
+#whyChooseUs > *,
+.funnel-step:not(#step1) > *{
+  margin-left:auto;
+  margin-right:auto
+}
+
+/* step number tag */
+.step-tag{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--blue-pale);color:var(--blue);
+  font-size:.72rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;
+  padding:6px 14px;border-radius:100px;margin-bottom:20px;
+  border:1px solid rgba(26,86,219,.15)
+}
+.step-tag-num{
+  width:18px;height:18px;border-radius:50%;background:var(--blue);
+  color:#fff;font-size:.62rem;font-weight:700;
+  display:flex;align-items:center;justify-content:center
+}
+
+/* ═══════════════════════════════════════════
+   STEP 1 — VSL HERO
+═══════════════════════════════════════════ */
+#step1{
+  background:#101010;
+  min-height:100svh;
+  padding:0;
+  isolation:isolate
+}
+.hero-media{
+  position:absolute;inset:0;
+  overflow:hidden;z-index:-1;
+  contain:layout paint style;
+  transform:translateZ(0)
+}
+.hero-media img{
+  position:absolute;top:50%;left:50%;
+  width:100%;height:100%;object-fit:cover;
+  transform:translate3d(-50%,-50%,0);
+  transform-origin:center;
+  backface-visibility:hidden;
+  pointer-events:none;
+  animation:heroStillZoom 5s cubic-bezier(.16,1,.3,1) both;
+  will-change:transform
+}
+.hero-black-overlay{
+  position:absolute;
+  inset:0;
+  z-index:0;
+  background:#000;
+  opacity:.75;
+  pointer-events:none
+}
+
+.hero-video-card{
+  position:absolute;
+  right:5%;
+  top:50%;
+  z-index:1;
+  width:clamp(380px,40vw,640px);
+  aspect-ratio:16/9;
+  border-radius:18px;
+  overflow:hidden;
+  background:#050505;
+  border:1px solid rgba(255,255,255,.18);
+  box-shadow:0 28px 80px rgba(0,0,0,.36);
+  transform:translateY(-50%);
+  contain:layout paint
+}
+.hero-video-card video{
+  width:100%;
+  height:100%;
+  display:block;
+  object-fit:cover;
+  background:#050505;
+  cursor:pointer;
+  touch-action:manipulation
+}
+.hero-video-wrap{
+  position:absolute;
+  right:5%;
+  top:50%;
+  z-index:1;
+  width:clamp(380px,40vw,640px);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:12px;
+  transform:translateY(-50%);
+}
+.hero-sound-cue{
+  display:inline-flex;
+  flex-direction:column;
+  align-items:center;
+  gap:4px;
+  color:rgba(255,255,255,.86);
+  font-size:.76rem;
+  font-weight:700;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  text-shadow:0 10px 24px rgba(0,0,0,.42);
+  pointer-events:none;
+  user-select:none;
+}
+.hero-sound-cue span{
+  display:block;
+}
+.hero-sound-arrow{
+  font-size:1.15rem;
+  line-height:1;
+  animation:heroSoundArrow 1.5s ease-in-out infinite;
+}
+.hero-sound-text{
+  white-space:nowrap;
+}
+.hero-brand-lockup{
+  position:absolute;
+  left:5%;
+  top:calc(50% - 96px);
+  z-index:1;
+  transform:translateY(-50%);
+  width:min(48vw,760px)
+}
+.hero-brand-row{
+  display:flex;
+  align-items:center;
+  gap:10px
+}
+.hero-brand-row img{
+  width:clamp(190px,18vw,330px);
+  height:auto;
+  object-fit:contain;
+  display:block;
+  transform:translateX(96px)
+}
+.hero-brand-row h1{
+  font-size:clamp(3rem,7vw,6.8rem);
+  line-height:.95;
+  font-weight:900;
+  color:#fff;
+  text-shadow:0 16px 40px rgba(0,0,0,.5);
+  max-width:7.5em
+}
+.hero-brand-row h1 .roof-blue{color:var(--blue-light)}
+.hero-conversion-copy{
+  margin-top:14px;
+  margin-left:clamp(52px,5vw,96px);
+  max-width:620px
+}
+.hero-conversion-copy p{
+  color:rgba(255,255,255,.82);
+  font-size:clamp(1.02rem,1.55vw,1.28rem);
+  line-height:1.62;
+  font-weight:500;
+  text-shadow:0 12px 34px rgba(0,0,0,.5);
+  margin:0
+}
+.hero-actions{
+  display:flex;
+  align-items:center;
+  gap:14px;
+  margin-top:26px;
+  flex-wrap:wrap
+}
+.hero-action{
+  min-height:52px;
+  min-width:210px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:15px 24px;
+  border-radius:12px;
+  font-family:"SF Pro Text",-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;
+  font-size:.95rem;
+  font-weight:800;
+  text-decoration:none;
+  cursor:pointer;
+  border:1.5px solid transparent;
+  transition:transform .22s ease,box-shadow .22s ease,background-color .22s ease,border-color .22s ease,color .22s ease;
+  box-shadow:0 16px 38px rgba(0,0,0,.28)
+}
+.hero-action:hover{transform:translateY(-2px)}
+.hero-action--primary{
+  background:var(--blue);
+  color:#fff;
+  box-shadow:0 18px 42px rgba(26,86,219,.34)
+}
+.hero-action--primary:hover{
+  background:var(--blue-light);
+  box-shadow:0 22px 48px rgba(26,86,219,.42)
+}
+.hero-action--secondary{
+  background:rgba(255,255,255,.03);
+  color:var(--blue-light);
+  border-color:var(--blue-light);
+}
+.hero-action--secondary:hover{
+  background:#fff;
+  color:var(--blue);
+  border-color:#fff;
+  box-shadow:0 18px 44px rgba(255,255,255,.18)
+}
+
+@keyframes heroStillZoom{
+  from{transform:translate3d(-50%,-50%,0) scale(1)}
+  to{transform:translate3d(-50%,-50%,0) scale(1.055)}
+}
+@keyframes heroSoundArrow{
+  0%,100%{transform:translateY(0);opacity:.72}
+  50%{transform:translateY(-7px);opacity:1}
+}
+
+/* ═══════════════════════════════════════════
+   HERO TESTIMONIALS
+═══════════════════════════════════════════ */
+#heroTestimonials{
+  background:#fff;
+  padding:84px 5% 0;
+  position:relative;
+  overflow:hidden
+}
+#heroTestimonials::before{
+  content:'';
+  position:absolute;top:-100px;right:-80px;
+  width:280px;height:280px;border-radius:50%;
+  background:radial-gradient(circle, rgba(226,232,240,.8) 0%, rgba(226,232,240,0) 72%);
+  pointer-events:none
+}
+.google-reviews-layout{
+  max-width:1240px;
+  margin:0 auto;
+  display:grid;
+  grid-template-columns:220px minmax(0,1fr);
+  gap:26px;
+  align-items:center
+}
+.review-summary{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  justify-content:center;
+  padding:18px 10px 18px 0
+}
+.review-summary-kicker{
+  font-size:.92rem;
+  font-weight:800;
+  letter-spacing:.06em;
+  color:#111827;
+  text-transform:uppercase;
+  margin-bottom:14px
+}
+.review-summary-stars{
+  color:#fbbc04;
+  font-size:2.8rem;
+  letter-spacing:3px;
+  line-height:1;
+  margin-bottom:12px
+}
+.review-summary-meta{
+  color:#111827;
+  font-size:.94rem;
+  margin-bottom:16px
+}
+.review-summary-meta strong{font-weight:800}
+.google-wordmark{
+  display:inline-flex;
+  align-items:center;
+  gap:0;
+  font-size:1.8rem;
+  font-weight:500;
+  line-height:1
+}
+.google-wordmark span:nth-child(1){color:#4285f4}
+.google-wordmark span:nth-child(2){color:#db4437}
+.google-wordmark span:nth-child(3){color:#f4b400}
+.google-wordmark span:nth-child(4){color:#4285f4}
+.google-wordmark span:nth-child(5){color:#0f9d58}
+.google-wordmark span:nth-child(6){color:#db4437}
+.reviews-stage{
+  position:relative;
+  min-width:0
+}
+.testi-rotator{
+  width:100%;
+  margin:0;
+  position:relative;
+  min-height:286px;
+  --testi-card-height:auto
+}
+.testi-track{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:18px;
+  align-items:stretch;
+  grid-auto-rows:1fr;
+  transition:opacity .65s ease, transform .65s cubic-bezier(.22,1,.36,1);
+  will-change:transform, opacity
+}
+.testi-track.is-live{
+  position:relative;
+  opacity:1;
+  transform:translate3d(0,0,0) scale(1)
+}
+.testi-track.is-next{
+  position:absolute;
+  inset:0;
+  opacity:0;
+  transform:translate3d(38px,8px,0) scale(.99);
+  pointer-events:none
+}
+.testi-track.anim-out{
+  opacity:0;
+  transform:translate3d(-38px,-8px,0) scale(.99)
+}
+.testi-track.anim-in{
+  opacity:1;
+  transform:translate3d(0,0,0) scale(1)
+}
+.bgblue{
+  background:#f4f4f5;
+  padding:0;
+  border-radius:18px;
+  border:1px solid #ececec;
+  box-shadow:0 8px 24px rgba(15,23,42,.06);
+  transition:transform .8s cubic-bezier(.22,1,.36,1), opacity .8s ease, filter .8s ease, box-shadow .8s ease;
+  min-height:var(--testi-card-height);
+  height:var(--testi-card-height)
+}
+.bgblue.rot-left,.bgblue.rot-center,.bgblue.rot-right{transform:none}
+.testi-track.is-next .bgblue{opacity:0}
+.testi-track.is-next .bgblue:nth-child(1){transform:translate(82px,0)}
+.testi-track.is-next .bgblue:nth-child(2){transform:translate(-56px,0)}
+.testi-track.is-next .bgblue:nth-child(3){transform:translate(64px,0)}
+.testi-track.anim-out .bgblue:nth-child(1){opacity:0;transform:translate(-74px,0)}
+.testi-track.anim-out .bgblue:nth-child(2){opacity:0;transform:translate(68px,0)}
+.testi-track.anim-out .bgblue:nth-child(3){opacity:0;transform:translate(-72px,0)}
+.testi-track.anim-in .bgblue{opacity:1}
+.testi-track.anim-in .bgblue:nth-child(1),
+.testi-track.anim-in .bgblue:nth-child(2),
+.testi-track.anim-in .bgblue:nth-child(3){transform:none}
+.card{
+  font-size:1rem;
+  color:#111827;
+  background:#f4f4f5;
+  padding:16px 18px 15px;
+  border-radius:18px;
+  min-height:var(--testi-card-height);
+  height:var(--testi-card-height);
+  display:flex;
+  flex-direction:column;
+  gap:12px
+}
+.review-card-top{
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:14px
+}
+.reviewer{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  min-width:0
+}
+.testi-avatar{
+  width:44px;height:44px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-weight:700;
+  font-size:1rem;
+  color:#fff;
+  flex-shrink:0;
+  overflow:hidden
+}
+.testi-avatar.has-photo img{
+  width:100%;height:100%;object-fit:cover
+}
+.reviewer-main{min-width:0}
+.testi-name{
+  font-weight:800;
+  font-size:.92rem;
+  color:#111827;
+  line-height:1.25;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis
+}
+.testi-age{
+  font-size:.8rem;
+  color:#6b7280;
+  margin-top:3px
+}
+.google-mark{
+  width:25px;height:25px;flex-shrink:0
+}
+.review-stars-row{
+  display:flex;
+  align-items:center;
+  gap:8px
+}
+.testi-stars{
+  color:#fbbc04;
+  letter-spacing:1px;
+  font-size:1.28rem;
+  line-height:1
+}
+.verified-badge{
+  width:16px;height:16px;border-radius:50%;
+  background:#4285f4;
+  color:#fff;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  font-size:.64rem;
+  font-weight:900
+}
+.testi-quote{
+  line-height:1.42;
+  font-size:.84rem;
+  color:#111827;
+  display:-webkit-box;
+  -webkit-line-clamp:4;
+  -webkit-box-orient:vertical;
+  overflow:hidden;
+  flex:1
+}
+.testi-loc{
+  font-size:.74rem;
+  color:#6b7280
+}
+.review-read{
+  color:#8a8a8a;
+  font-size:.78rem;
+  font-weight:500
+}
+
+/* ═══════════════════════════════════════════
+   KNOWLEDGE TRANSITION
+═══════════════════════════════════════════ */
+#knowledgeBase{
+  background:
+    radial-gradient(circle at top, rgba(191,219,254,.55) 0%, rgba(255,255,255,0) 32%),
+    linear-gradient(180deg, #eef5ff 0%, #ffffff 55%, #f6f9ff 100%);
+  padding:120px 5% 112px;
+  position:relative;
+  overflow:hidden
+}
+#knowledgeBase::before{
+  content:'';
+  position:absolute;inset:auto auto 14% -6%;
+  width:320px;height:320px;border-radius:50%;
+  background:radial-gradient(circle, rgba(26,86,219,.08) 0%, rgba(26,86,219,0) 68%);
+  pointer-events:none
+}
+.kb-shell{
+  max-width:1100px;margin:0 auto;
+  display:grid;grid-template-columns:320px 1fr;gap:52px;align-items:start
+}
+.kb-loader-wrap{
+  display:flex;justify-content:center;align-items:flex-start
+}
+.loader-shell{
+  width:100%;display:flex;justify-content:center;
+  min-height:260px
+}
+.loader-shell:not(.v) svg *{animation-play-state:paused!important}
+.loader {
+  scale: 0.78;
+  position: relative;
+  width: 220px;
+  height: 330px;
+  translate: 0 -8px;
+}
+.loader svg {
+  display:block;
+}
+.kb-copy{
+  display:flex;flex-direction:column;gap:28px
+}
+.kb-copy .step-tag{
+  align-self:flex-start;
+  background:#dbeafe;
+  color:var(--blue-deep)
+}
+.kb-title{
+  font-size:clamp(2rem,4vw,3.4rem);
+  color:var(--text);
+  line-height:1.05;
+  max-width:760px
+}
+.kb-sub{
+  font-size:1.08rem;
+  color:var(--muted);
+  line-height:1.8;
+  max-width:720px
+}
+.kb-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:18px;
+  margin-top:6px
+}
+.kb-card{
+  background:rgba(255,255,255,.88);
+  border:1.5px solid rgba(26,86,219,.12);
+  border-radius:20px;
+  padding:26px 24px 24px;
+  box-shadow:0 18px 48px rgba(26,86,219,.08);
+  backdrop-filter:blur(12px)
+}
+.kb-card h3{
+  font-family:"SF Pro Text",-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;
+  font-size:1.02rem;
+  margin-bottom:10px;
+  color:var(--blue-deep)
+}
+.kb-card p{
+  color:var(--muted);
+  font-size:.92rem;
+  line-height:1.75;
+  margin-bottom:12px
+}
+.kb-card strong{
+  display:block;
+  color:var(--text);
+  font-size:.86rem;
+  line-height:1.6
+}
+
+/* ═══════════════════════════════════════════
+   STEP 2 — PROBLEM
+═══════════════════════════════════════════ */
+#step2{
+  background:none;
+  position:relative;
+  isolation:isolate;
+  display:block;
+  min-height:140vh;
+  padding-top:110px;
+  padding-bottom:96px;
+  overflow:visible
+}
+.step2-bg-wrap{
+  position:absolute;
+  inset:0;
+  z-index:0;
+  pointer-events:none
+}
+.step2-bg{
+  position:sticky;
+  top:58px;
+  height:calc(100vh - 58px);
+  margin-bottom:calc(-1 * (100vh - 58px));
+  background:
+    linear-gradient(180deg,rgba(245,249,255,.66) 0%,rgba(245,249,255,.76) 100%),
+    url('assets/images/Roofer Background.webp') center center/cover no-repeat;
+  transform:translateZ(0)
+}
+#step2 .step-inner{
+  position:relative;
+  z-index:1;
+  padding-top:14px
+}
+.problem-intro{text-align:center;margin:0 auto 48px}
+.problem-intro h2{font-size:clamp(2rem,3.5vw,3rem);margin-bottom:16px}
+.problem-intro p{font-size:1.05rem;color:#000;line-height:1.75;max-width:640px;margin:0 auto}
+.pain-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.pain-card{
+  background:#fff;border-radius:var(--radius);padding:28px 24px;
+  border:1.5px solid var(--line);transition:border-color .3s ease,box-shadow .3s ease,transform .3s ease;position:relative;overflow:hidden
+}
+.pain-card::after{
+  content:'';position:absolute;bottom:0;left:0;right:0;height:3px;
+  background:var(--blue);transform:scaleX(0);transform-origin:left;transition:transform .3s
+}
+.pain-card:hover{border-color:var(--blue);box-shadow:var(--shadow);transform:translateY(-3px)}
+.pain-card:hover::after{transform:scaleX(1)}
+.pain-emoji{font-size:2rem;margin-bottom:14px}
+.pain-card h3{font-family:"SF Pro Text",-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;font-weight:700;font-size:.97rem;margin-bottom:8px}
+.pain-card p{color:var(--muted);font-size:.85rem;line-height:1.65}
+.pain-cta-bridge{
+  margin-top:52px;background:linear-gradient(135deg,var(--blue-deep) 0%,var(--blue) 100%);
+  border-radius:20px;padding:40px 44px;
+  display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap
+}
+.bridge-text h3{color:#fff;font-size:1.6rem;margin-bottom:8px}
+.bridge-text p{color:rgba(255,255,255,.65);font-size:.93rem;line-height:1.6}
+.btn-white{
+  background:#fff;color:var(--blue);border:none;
+  padding:15px 30px;border-radius:10px;font-weight:700;
+  cursor:pointer;font-family:"SF Pro Text",-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;font-size:.95rem;
+  white-space:nowrap;transition:background-color .2s ease,transform .2s ease;flex-shrink:0
+}
+.btn-white:hover{background:var(--blue-pale);transform:translateY(-1px)}
+
+/* ═══════════════════════════════════════════
+   STEP 3 — SOLUTION / ABOUT
+═══════════════════════════════════════════ */
+#step3{background:#fff}
+.solution-grid{display:grid;grid-template-columns:minmax(360px,460px) minmax(0,1fr);gap:64px;align-items:start;justify-content:center}
+.solution-img-col{position:relative}
+.solution-img{
+  width:100%;border-radius:20px;overflow:hidden;height:520px;
+  box-shadow:var(--shadow-lg)
+}
+.solution-img img{width:100%;height:100%;object-fit:cover}
+.solution-img.portrait-frame{
+  overflow:visible;
+  background:transparent;
+  display:flex;
+  align-items:flex-end;
+  justify-content:center;
+  height:760px;
+  box-shadow:none;
+}
+.solution-img.portrait-frame img{
+  object-fit:contain;
+  object-position:center top;
+  width:auto;
+  height:100%;
+  max-width:118%;
+  display:block;
+  border-radius:18px;
+  box-shadow:0 22px 42px rgba(15, 23, 42, 0.2);
+}
+.image-badge-stack{
+  position:absolute;left:-16px;bottom:22px;
+  display:flex;flex-direction:column;gap:10px
+}
+.image-badge{
+  display:inline-flex;align-items:center;gap:10px;
+  background:rgba(255,255,255,.96);
+  border:1.5px solid rgba(26,86,219,.12);
+  border-radius:999px;
+  padding:11px 16px;
+  box-shadow:0 16px 28px rgba(15,23,42,.12)
+}
+.image-badge-mark{
+  width:30px;height:30px;border-radius:50%;
+  background:linear-gradient(135deg,var(--blue) 0%,var(--blue-dark) 100%);
+  color:#fff;display:flex;align-items:center;justify-content:center;
+  font-size:.82rem;font-weight:800;flex-shrink:0
+}
+.image-badge span{
+  font-size:.76rem;font-weight:700;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--text)
+}
+.solution-text h2{font-size:clamp(1.9rem,3vw,2.8rem);margin-bottom:18px}
+.solution-text h2 em{color:var(--blue);font-style:normal}
+.solution-text p{color:var(--muted);font-size:1rem;line-height:1.8}
+.solution-subhead{
+  font-size:1.06rem;
+  color:var(--muted);
+  max-width:620px;
+  margin:-2px auto 28px
+}
+.solution-text{text-align:center}
+.solution-text > .step-tag{margin-left:auto;margin-right:auto}
+.profile-intro,.belief-card,.guidance-card,.mission-card{text-align:left}
+.profile-intro{
+  background:linear-gradient(180deg,#f8fbff 0%,#eef5ff 100%);
+  border:1.5px solid rgba(26,86,219,.1);
+  border-radius:20px;
+  padding:24px 24px 22px;
+  margin-bottom:22px
+}
+.profile-intro h3,.belief-card h3,.guidance-card h3,.mission-card h3{
+  font-size:1.18rem;
+  margin-bottom:10px;
+  color:var(--text)
+}
+.profile-intro p,.belief-card p,.guidance-card p,.mission-card p{
+  color:var(--muted);
+  font-size:.95rem;
+  line-height:1.72
+}
+.intro-facts{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px 16px;
+  margin-top:18px
+}
+.fact-chip{
+  display:flex;align-items:flex-start;gap:12px;
+  padding:12px 14px;
+  border-radius:16px;
+  background:#fff;
+  border:1.5px solid rgba(26,86,219,.1)
+}
+.fact-icon,.belief-icon,.guide-icon,.service-icon{
+  width:28px;height:28px;border-radius:50%;
+  flex-shrink:0;
+  position:relative;
+  background:linear-gradient(135deg,#dbeafe 0%,#bfdbfe 100%);
+  border:1px solid rgba(26,86,219,.16)
+}
+.fact-icon::before,.belief-icon::before,.guide-icon::before,.service-icon::before{
+  content:'';
+  position:absolute;inset:50% auto auto 50%;
+  width:10px;height:10px;border-radius:50%;
+  background:var(--blue);
+  transform:translate(-50%,-50%)
+}
+.fact-chip span{
+  color:var(--text);
+  font-size:.88rem;
+  line-height:1.55;
+  font-weight:600
+}
+.belief-card,.guidance-card,.mission-card{
+  border-radius:22px;
+  padding:24px;
+  border:1.5px solid rgba(26,86,219,.11);
+  background:#fff;
+  box-shadow:0 14px 36px rgba(15,23,42,.05);
+  margin-bottom:18px
+}
+.belief-grid,.guide-grid,.service-list{
+  display:grid;
+  gap:12px;
+  margin-top:16px
+}
+.belief-item,.guide-item,.service-item{
+  display:flex;align-items:flex-start;gap:12px
+}
+.belief-item span,.guide-item span,.service-item span{
+  color:var(--text);
+  font-size:.92rem;
+  line-height:1.62
+}
+.belief-notes,.guidance-note{
+  margin-top:16px;
+  padding-top:16px;
+  border-top:1px solid rgba(26,86,219,.1)
+}
+.belief-notes p,.guidance-note p{
+  color:var(--blue-deep);
+  font-size:.93rem;
+  font-weight:700;
+  margin:0 0 8px
+}
+.service-list{
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  margin-top:18px
+}
+.service-item{
+  padding:14px 16px;
+  border-radius:16px;
+  background:linear-gradient(180deg,#f8fbff 0%,#eef5ff 100%);
+  border:1.5px solid rgba(26,86,219,.1)
+}
+.service-item span{font-weight:700}
+.service-caption{
+  color:var(--muted);
+  font-size:.9rem;
+  margin-top:12px
+}
+.mission-card{
+  background:linear-gradient(135deg,#0d3d9e 0%,#1a56db 100%);
+  color:#fff
+}
+.mission-card h3,.mission-card p,.mission-card .signature{
+  color:#fff
+}
+.mission-card p{color:rgba(255,255,255,.86)}
+.mission-cta{
+  margin-top:18px;
+  display:flex;flex-wrap:wrap;gap:14px;align-items:center
+}
+.signature{
+  display:block;
+  margin-top:16px;
+  font-family:"Snell Roundhand","Brush Script MT","Segoe Script",cursive;
+  font-size:1.9rem;
+  line-height:1
+}
+.soft-cta{
+  display:inline-flex;align-items:center;gap:10px;
+  background:#fff;color:var(--blue);
+  padding:14px 22px;border-radius:999px;
+  text-decoration:none;font-weight:800;
+  box-shadow:0 12px 28px rgba(10,42,110,.2)
+}
+.soft-cta:hover{transform:translateY(-1px)}
+
+/* stats strip */
+.stats-row{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  gap:0;border:1.5px solid var(--line);border-radius:14px;overflow:hidden;margin-top:48px
+}
+.stat-box{
+  padding:24px 16px;text-align:center;border-right:1px solid var(--line)
+}
+.stat-box:last-child{border-right:none}
+.stat-num{font-family:"SF Pro Display",-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;font-size:2rem;font-weight:900;color:var(--blue);line-height:1}
+.stat-lbl{font-size:.72rem;font-weight:600;color:var(--muted);margin-top:5px;text-transform:uppercase;letter-spacing:.5px}
+
+/* ═══════════════════════════════════════════
+   STEP 4 — SOCIAL PROOF (mid-funnel)
+═══════════════════════════════════════════ */
+#step4{background:linear-gradient(160deg,var(--blue-deep) 0%,var(--blue) 100%);position:relative}
+#step4::before{
+  content:'';position:absolute;inset:0;
+  background:url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1600&q=50') center/cover no-repeat;
+  opacity:.05;pointer-events:none
+}
+#step4 .step-tag{background:rgba(255,255,255,.12);color:rgba(255,255,255,.9);border-color:rgba(255,255,255,.2)}
+#step4 .step-tag-num{background:rgba(255,255,255,.2);color:#fff}
+.proof-head{text-align:center;margin-bottom:56px}
+.proof-head h2{color:#fff;font-size:clamp(2rem,3.5vw,3rem);margin-bottom:12px}
+.proof-head p{color:rgba(255,255,255,.6);font-size:1rem;max-width:520px;margin:0 auto}
+.tcard-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-bottom:40px}
+.tcard{
+  background:rgba(255,255,255,.07);backdrop-filter:blur(10px);
+  border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);
+  padding:28px 24px;transition:all .3s
+}
+.tcard:hover{background:rgba(255,255,255,.12);transform:translateY(-3px)}
+.tcard-stars{color:#fbbf24;font-size:.85rem;letter-spacing:2px;margin-bottom:14px}
+.tcard-quote{color:rgba(255,255,255,.85);font-size:.92rem;line-height:1.75;margin-bottom:20px;font-style:italic}
+.tcard-author{display:flex;align-items:center;gap:12px}
+.tcard-av{
+  width:40px;height:40px;border-radius:50%;
+  background:rgba(255,255,255,.15);color:#fff;font-weight:700;
+  display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0
+}
+.tcard-name{color:#fff;font-weight:700;font-size:.88rem}
+.tcard-loc{color:rgba(255,255,255,.45);font-size:.75rem}
+.proof-big{
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);
+  border-radius:20px;padding:40px 44px;
+  display:block;
+  position:relative;
+  overflow:visible
+}
+.proof-big-image{
+  position:relative;
+  width:min(170%,1480px);
+  margin:0 auto;
+  max-width:none;
+  transform:translateY(-12px);
+  left:50%;
+  translate:-50% 0;
+  filter:drop-shadow(0 26px 50px rgba(5,17,41,.34))
+}
+.proof-big-image::before{
+  content:'';
+  position:absolute;
+  inset:auto 7% -26px;
+  height:32px;
+  border-radius:999px;
+  background:radial-gradient(circle,rgba(3,12,31,.42) 0%,rgba(3,12,31,0) 72%);
+  z-index:0
+}
+.proof-big-image img{
+  position:relative;
+  z-index:1;
+  display:block;
+  width:100%;
+  height:auto;
+  border-radius:22px;
+  border:1px solid rgba(255,255,255,.42);
+  box-shadow:
+    0 22px 54px rgba(7,24,58,.24),
+    0 0 0 1px rgba(255,255,255,.08) inset;
+  transform:perspective(1400px) rotateX(3deg) scale(1.02);
+  transition:transform .42s cubic-bezier(.22,1,.36,1),box-shadow .42s ease
+}
+.proof-big-image:hover img{
+  transform:perspective(1400px) rotateX(3deg) scale(1.06)
+}
+
+/* ═══════════════════════════════════════════
+   STEP 5 — SERVICES
+═══════════════════════════════════════════ */
+#step5{background:var(--off)}
+.services-intro{text-align:center;margin-bottom:56px}
+.services-intro h2{font-size:clamp(1.9rem,3.5vw,2.9rem);margin-bottom:14px}
+.services-intro p{color:var(--muted);font-size:1rem;line-height:1.7;max-width:560px;margin:0 auto}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc-card{
+  background:#fff;border:1.5px solid var(--line);border-radius:var(--radius);
+  padding:28px 24px;transition:all .3s;cursor:default;position:relative;overflow:hidden
+}
+.svc-card::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:3px;
+  background:var(--blue);transform:scaleX(0);transform-origin:left;transition:transform .35s
+}
+.svc-card:hover{border-color:var(--blue);box-shadow:var(--shadow);transform:translateY(-4px)}
+.svc-card:hover::before{transform:scaleX(1)}
+.svc-icon{
+  width:48px;height:48px;border-radius:10px;background:var(--blue-pale);
+  color:var(--blue);display:flex;align-items:center;justify-content:center;
+  font-size:1.3rem;margin-bottom:16px
+}
+.svc-card h3{font-family:"SF Pro Text",-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;font-weight:700;font-size:.97rem;margin-bottom:8px}
+.svc-card p{color:var(--muted);font-size:.83rem;line-height:1.65}
+.svc-cta{
+  text-align:center;margin-top:48px;
+  background:var(--blue-mist);border:1.5px solid rgba(26,86,219,.15);
+  border-radius:16px;padding:32px;
+}
+.svc-cta p{color:var(--muted);font-size:.93rem;margin-bottom:20px}
+.btn-blue{
+  background:var(--blue);color:#fff;border:none;
+  padding:15px 36px;border-radius:10px;font-weight:700;
+  cursor:pointer;font-family:"SF Pro Text",-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;font-size:.95rem;
+  transition:all .2s;display:inline-flex;align-items:center;gap:8px
+}
+.btn-blue:hover{background:var(--blue-dark);transform:translateY(-2px);box-shadow:0 8px 30px rgba(26,86,219,.3)}
+
+/* ═══════════════════════════════════════════
+   STEP 6 — HOW IT WORKS
+═══════════════════════════════════════════ */
+#step6{background:#fff}
+.hiw-head{text-align:center;margin-bottom:72px}
+.hiw-head h2{font-size:clamp(1.9rem,3.5vw,2.9rem);margin-bottom:14px}
+.hiw-head p{color:var(--muted);font-size:1rem;max-width:540px;margin:0 auto;line-height:1.7}
+.hiw-track{position:relative;display:flex;flex-direction:column;gap:0}
+.hiw-track::before{
+  content:'';position:absolute;left:42px;top:64px;bottom:64px;width:2px;
+  background:linear-gradient(180deg,var(--blue) 0%,var(--blue-pale) 100%);
+  z-index:0
+}
+.hiw-step{
+  display:grid;grid-template-columns:84px 1fr;gap:0;align-items:start;
+  position:relative;z-index:1;padding-bottom:48px
+}
+.hiw-step:last-child{padding-bottom:0}
+.hiw-num-col{display:flex;flex-direction:column;align-items:center;padding-top:4px}
+.hiw-circle{
+  width:84px;height:84px;border-radius:50%;
+  background:var(--blue);color:#fff;
+  display:flex;align-items:center;justify-content:center;
+  font-family:"SF Pro Display",-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;font-size:2rem;font-weight:900;
+  box-shadow:0 8px 30px rgba(26,86,219,.25);flex-shrink:0
+}
+.hiw-content{
+  padding:18px 28px 18px 32px;
+  background:#fff;border:1.5px solid var(--line);
+  border-radius:var(--radius);margin-left:0;
+  transition:all .3s
+}
+.hiw-step:hover .hiw-content{border-color:var(--blue);box-shadow:var(--shadow)}
+.hiw-content h3{font-size:1.25rem;margin-bottom:8px}
+.hiw-content p{color:var(--muted);font-size:.9rem;line-height:1.7}
+.hiw-badge{
+  display:inline-flex;align-items:center;gap:6px;
+  background:var(--blue-pale);color:var(--blue);
+  font-size:.72rem;font-weight:700;padding:4px 10px;border-radius:100px;margin-top:10px
+}
+.hiw-cta-center{text-align:center;margin-top:56px}
+.hiw-cta-center p{color:var(--muted);font-size:.82rem;margin-top:10px}
+
+/* ═══════════════════════════════════════════
+   STEP 7 — BEFORE / AFTER
+═══════════════════════════════════════════ */
+#step7{
+  background:var(--off);
+  min-height:auto;
+  align-items:flex-start;
+  padding-top:96px;
+  padding-bottom:72px
+}
+.ba-head{text-align:center;margin-bottom:42px}
+.ba-head h2{font-size:clamp(1.75rem,3vw,2.55rem);margin-bottom:14px}
+.ba-head p{color:var(--muted);font-size:.97rem;max-width:560px;margin:0 auto;line-height:1.72}
+.ba-showcase{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:24px;
+  align-items:stretch
+}
+.ba-tile{
+  display:flex;
+  flex-direction:column;
+  border-radius:24px;
+  overflow:hidden;
+  background:linear-gradient(180deg,#fff 0%,#f8fbff 100%);
+  border:1.5px solid rgba(26,86,219,.12);
+  box-shadow:0 16px 42px rgba(14,35,78,.08);
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease
+}
+.ba-tile:hover{
+  border-color:rgba(26,86,219,.28);
+  box-shadow:0 22px 54px rgba(14,35,78,.14);
+  transform:translateY(-4px)
+}
+.ba-cta-wrap{
+  display:flex;
+  justify-content:center;
+  margin-top:32px
+}
+.animated-button{
+  position:relative;
+  display:flex;
+  align-items:center;
+  gap:4px;
+  padding:16px 36px;
+  border:4px solid;
+  border-color:transparent;
+  font-size:16px;
+  background-color:inherit;
+  border-radius:100px;
+  font-weight:600;
+  color:var(--blue-light);
+  box-shadow:0 0 0 2px var(--blue-light);
+  cursor:pointer;
+  overflow:hidden;
+  transition:all .6s cubic-bezier(.23,1,.32,1)
+}
+.animated-button svg{
+  position:absolute;
+  width:24px;
+  fill:var(--blue-light);
+  z-index:9;
+  transition:all .8s cubic-bezier(.23,1,.32,1)
+}
+.animated-button .arr-1{
+  right:16px;
+}
+.animated-button .arr-2{
+  left:-25%;
+}
+.animated-button .circle{
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  width:20px;
+  height:20px;
+  background-color:var(--blue-light);
+  border-radius:50%;
+  opacity:0;
+  z-index:0;
+  transition:all .8s cubic-bezier(.23,1,.32,1)
+}
+.animated-button .text{
+  position:relative;
+  z-index:1;
+  white-space:nowrap;
+  transform:translateX(-12px);
+  transition:all .8s cubic-bezier(.23,1,.32,1)
+}
+.animated-button:hover{
+  box-shadow:0 0 0 12px transparent;
+  color:#ffffff;
+  border-radius:12px;
+}
+.animated-button:hover .arr-1{
+  right:-25%;
+}
+.animated-button:hover .arr-2{
+  left:16px;
+}
+.animated-button:hover .text{
+  transform:translateX(12px);
+}
+.animated-button:hover svg{
+  fill:#ffffff;
+}
+.animated-button:active{
+  scale:.95;
+  box-shadow:0 0 0 4px var(--blue-light);
+}
+.animated-button:hover .circle{
+  width:320px;
+  height:320px;
+  opacity:1;
+}
+.ba-modal{
+  position:fixed;
+  inset:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:32px 20px;
+  background:rgba(7,16,36,.28);
+  backdrop-filter:blur(18px) saturate(125%);
+  -webkit-backdrop-filter:blur(18px) saturate(125%);
+  opacity:0;
+  visibility:hidden;
+  pointer-events:none;
+  transition:opacity .32s ease,visibility .32s ease;
+  z-index:1200
+}
+.ba-modal.is-open{
+  opacity:1;
+  visibility:visible;
+  pointer-events:auto
+}
+.ba-modal__backdrop{
+  position:absolute;
+  inset:0;
+  background:linear-gradient(180deg,rgba(7,16,36,.14) 0%,rgba(7,16,36,.42) 100%)
+}
+.ba-modal__dialog{
+  position:relative;
+  width:min(1120px,100%);
+  max-height:min(88vh,920px);
+  overflow:auto;
+  border-radius:32px;
+  background:rgba(255,255,255,.94);
+  border:1px solid rgba(255,255,255,.78);
+  box-shadow:0 36px 90px rgba(9,23,54,.3);
+  transform:translateY(18px) scale(.985);
+  opacity:0;
+  transition:transform .36s cubic-bezier(.22,1,.36,1),opacity .36s ease;
+  -webkit-overflow-scrolling:touch
+}
+.ba-modal.is-open .ba-modal__dialog{
+  transform:translateY(0) scale(1);
+  opacity:1
+}
+.ba-modal__close{
+  position:absolute;
+  top:16px;
+  right:16px;
+  width:44px;
+  height:44px;
+  border:none;
+  border-radius:50%;
+  background:rgba(255,255,255,.92);
+  color:var(--ink);
+  font-size:1.55rem;
+  line-height:1;
+  cursor:pointer;
+  z-index:3;
+  box-shadow:0 10px 24px rgba(9,23,54,.12);
+  transition:transform .2s ease,background .2s ease
+}
+.ba-modal__close:hover{transform:scale(1.04);background:#fff}
+.ba-modal__grid{
+  display:grid;
+  grid-template-columns:minmax(0,1.18fr) minmax(320px,.82fr);
+  min-height:min(78vh,760px)
+}
+.ba-modal__visual{
+  padding:26px;
+  background:
+    radial-gradient(circle at top left,rgba(255,255,255,.72) 0%,rgba(255,255,255,0) 34%),
+    linear-gradient(180deg,#eef5ff 0%,#dce8fb 100%);
+  display:flex;
+  flex-direction:column;
+  gap:18px
+}
+.ba-modal__hero{
+  position:relative;
+  min-height:0;
+  aspect-ratio:4/3;
+  border-radius:26px;
+  overflow:hidden;
+  border:1px solid rgba(65,117,245,.14);
+  box-shadow:0 24px 56px rgba(20,45,96,.12);
+  background:#dbe8fb
+}
+.ba-modal__hero img{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+  display:block;
+  background:#dbe8fb
+}
+.ba-modal__stage-label{
+  position:absolute;
+  left:18px;
+  bottom:18px;
+  z-index:2;
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  padding:10px 14px;
+  border-radius:999px;
+  background:rgba(7,16,36,.52);
+  color:#fff;
+  font-size:.8rem;
+  font-weight:700;
+  letter-spacing:.04em;
+  backdrop-filter:blur(8px)
+}
+.ba-modal__nav{
+  position:absolute;
+  top:50%;
+  transform:translateY(-50%);
+  z-index:2;
+  width:54px;
+  height:54px;
+  border:none;
+  border-radius:50%;
+  background:rgba(255,255,255,.9);
+  color:var(--ink);
+  font-size:1.6rem;
+  line-height:1;
+  cursor:pointer;
+  box-shadow:0 16px 30px rgba(9,23,54,.14);
+  transition:transform .2s ease,background .2s ease
+}
+.ba-modal__nav:hover{transform:translateY(-50%) scale(1.04);background:#fff}
+.ba-modal__nav--prev{left:18px}
+.ba-modal__nav--next{right:18px}
+.ba-modal__filmstrip{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:12px
+}
+.ba-film-thumb{
+  position:relative;
+  border:none;
+  padding:0;
+  border-radius:16px;
+  overflow:hidden;
+  height:100px;
+  background:#fff;
+  cursor:pointer;
+  border:2px solid transparent;
+  box-shadow:0 10px 28px rgba(20,45,96,.12);
+  transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease,opacity .22s ease
+}
+.ba-film-thumb:hover{transform:translateY(-2px)}
+.ba-film-thumb.is-active{
+  border-color:var(--blue);
+  box-shadow:0 14px 30px rgba(26,86,219,.18)
+}
+.ba-film-thumb img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block
+}
+.ba-film-thumb::after{
+  content:'';
+  position:absolute;
+  inset:0;
+  background:linear-gradient(180deg,rgba(7,16,36,0) 0%,rgba(7,16,36,.18) 100%);
+  pointer-events:none
+}
+.ba-modal__copy{
+  padding:42px 36px 34px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  background:linear-gradient(180deg,rgba(255,255,255,.98) 0%,rgba(244,248,255,.98) 100%)
+}
+.ba-modal__eyebrow{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  width:max-content;
+  padding:7px 12px;
+  border-radius:999px;
+  background:var(--blue-pale);
+  color:var(--blue);
+  font-size:.75rem;
+  font-weight:800;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  margin-bottom:16px
+}
+.ba-modal__copy h3{
+  font-size:clamp(1.6rem,2.35vw,2.3rem);
+  line-height:1.08;
+  letter-spacing:-.04em;
+  margin-bottom:14px
+}
+.ba-modal__copy p{
+  color:var(--muted);
+  font-size:.95rem;
+  line-height:1.72;
+  margin-bottom:20px
+}
+.ba-modal__counter{
+  color:var(--blue);
+  font-size:.74rem;
+  font-weight:800;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  margin-bottom:12px
+}
+.ba-modal__facts{
+  display:grid;
+  gap:10px;
+  margin-bottom:24px
+}
+.ba-modal__fact{
+  display:flex;
+  gap:12px;
+  align-items:flex-start;
+  color:var(--ink);
+  font-size:.9rem;
+  line-height:1.52;
+  padding:10px 12px;
+  border-radius:12px;
+  background:rgba(255,255,255,.72);
+  border:1px solid rgba(26,86,219,.08)
+}
+.ba-modal__fact-dot{
+  width:10px;
+  height:10px;
+  border-radius:50%;
+  background:var(--blue);
+  margin-top:5px;
+  flex-shrink:0;
+  box-shadow:0 0 0 6px rgba(26,86,219,.12)
+}
+.ba-modal__actions{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-top:6px
+}
+.ba-modal__btn{
+  border:none;
+  border-radius:999px;
+  padding:14px 22px;
+  font-size:.96rem;
+  font-weight:700;
+  cursor:pointer;
+  transition:transform .2s ease,box-shadow .2s ease,background .2s ease
+}
+.ba-modal__btn:hover{transform:translateY(-1px)}
+.ba-modal__btn--primary{
+  background:var(--blue);
+  color:#fff;
+  box-shadow:0 14px 30px rgba(26,86,219,.22)
+}
+.ba-modal__btn--ghost{
+  background:#fff;
+  color:var(--ink);
+  box-shadow:inset 0 0 0 1.5px var(--line)
+}
+body.ba-modal-open{overflow:hidden}
+.ba-split{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  height:220px;
+  position:relative;
+  background:#dce7f8
+}
+.ba-img{overflow:hidden;position:relative;background:#dce7f8}
+.ba-img img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+  transition:transform .5s;
+  display:block
+}
+.ba-tile:hover .ba-img img{transform:scale(1.06)}
+.ba-lbl{
+  position:absolute;
+  top:12px;
+  left:12px;
+  background:rgba(10,42,110,.78);
+  color:#fff;
+  font-size:.65rem;
+  font-weight:700;
+  padding:5px 10px;
+  border-radius:999px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  backdrop-filter:blur(6px)
+}
+.ba-lbl.after{background:var(--blue);left:auto;right:12px}
+.ba-divider-line{
+  position:absolute;
+  top:16px;
+  left:50%;
+  bottom:16px;
+  width:2px;
+  background:rgba(255,255,255,.88);
+  z-index:5
+}
+.ba-divider-circle{
+  position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:6;
+  width:38px;height:38px;border-radius:50%;background:#fff;
+  border:1.5px solid rgba(26,86,219,.18);display:flex;align-items:center;justify-content:center;
+  color:var(--blue);font-size:.9rem;
+  box-shadow:0 10px 26px rgba(14,35,78,.12)
+}
+.ba-info{
+  padding:18px 20px 20px;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  flex:1
+}
+.ba-info-top{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px
+}
+.ba-info h4{
+  font-family:"SF Pro Text",-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;
+  font-weight:700;
+  font-size:.95rem;
+  margin:0
+}
+.ba-info p{color:var(--muted);font-size:.78rem;line-height:1.58;margin:0}
+.ba-tag{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:5px 10px;
+  border-radius:999px;
+  background:var(--blue-pale);
+  color:var(--blue);
+  font-size:.63rem;
+  font-weight:800;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  white-space:nowrap
+}
+
+/* ═══════════════════════════════════════════
+   STEP 8 — WHAT TO EXPECT
+═══════════════════════════════════════════ */
+#step8{background:#fff}
+.expect-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.expect-img-col{position:relative}
+.expect-img{border-radius:20px;overflow:hidden;height:500px;box-shadow:var(--shadow-lg)}
+.expect-img img{width:100%;height:100%;object-fit:cover}
+.expect-float{
+  position:absolute;bottom:-24px;right:-24px;
+  background:#fff;border:2px solid var(--line);border-radius:14px;
+  padding:18px 22px;box-shadow:var(--shadow);max-width:240px
+}
+.expect-float p{font-size:.82rem;line-height:1.6;color:var(--muted);font-style:italic}
+.expect-float strong{color:var(--blue);font-size:.75rem;display:block;margin-top:6px}
+.expect-content h2{font-size:clamp(1.8rem,3vw,2.6rem);margin-bottom:16px}
+.expect-content h2 em{color:var(--blue);font-style:normal}
+.expect-content>p{color:var(--muted);font-size:1rem;line-height:1.75;margin-bottom:32px}
+.xsteps{display:flex;flex-direction:column;gap:14px}
+.xstep{
+  display:flex;gap:16px;align-items:flex-start;
+  padding:18px;border-radius:10px;
+  border-left:3px solid transparent;background:var(--off);
+  transition:all .3s
+}
+.xstep:hover{border-left-color:var(--blue);background:var(--blue-mist)}
+.xstep-n{
+  width:32px;height:32px;border-radius:50%;background:var(--blue);
+  color:#fff;font-weight:700;font-size:.82rem;flex-shrink:0;
+  display:flex;align-items:center;justify-content:center;font-family:"SF Pro Display",-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif
+}
+.xstep h4{font-family:"SF Pro Text",-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;font-weight:700;font-size:.93rem;margin-bottom:3px}
+.xstep p{color:var(--muted);font-size:.82rem;line-height:1.55}
+
+/* ═══════════════════════════════════════════
+   STEP 9 — FAQ
+═══════════════════════════════════════════ */
+#step9{background:var(--off)}
+.faq-head{text-align:center;margin-bottom:52px}
+.faq-head h2{font-size:clamp(1.9rem,3.5vw,2.9rem);margin-bottom:14px}
+.faq-head p{color:var(--muted);font-size:1rem;max-width:500px;margin:0 auto;line-height:1.7}
+.faq-list{max-width:800px;margin:0 auto}
+.faq-item{
+  background:#fff;border-radius:12px;margin-bottom:10px;
+  border:1.5px solid var(--line);overflow:hidden;transition:all .3s
+}
+.faq-item.open{border-color:var(--blue);box-shadow:var(--shadow-sm)}
+.faq-q{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:20px 22px;cursor:pointer;font-weight:600;font-size:.95rem;
+  transition:color .2s
+}
+.faq-item.open .faq-q{color:var(--blue)}
+.faq-icon{
+  width:26px;height:26px;border-radius:50%;
+  background:var(--off);display:flex;align-items:center;justify-content:center;
+  font-size:1rem;flex-shrink:0;transition:all .3s;color:var(--muted)
+}
+.faq-item.open .faq-icon{background:var(--blue);color:#fff;transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .4s ease,padding .3s;
+  padding:0 22px;color:var(--muted);font-size:.9rem;line-height:1.75
+}
+.faq-item.open .faq-a{max-height:200px;padding-bottom:20px}
+.faq-cta{text-align:center;margin-top:44px}
+.faq-cta p{color:var(--muted);font-size:.9rem;margin-bottom:20px}
+
+/* ═══════════════════════════════════════════
+   STEP 10 — FINAL CTA (Booking)
+═══════════════════════════════════════════ */
+#step10{
+  background:linear-gradient(160deg,var(--blue-deep) 0%,var(--blue) 100%);
+  text-align:center;min-height:auto;padding:100px 5%
+}
+.final-deco{
+  position:absolute;top:-200px;left:50%;transform:translateX(-50%);
+  width:800px;height:800px;
+  background:radial-gradient(circle,rgba(255,255,255,.06) 0%,transparent 70%);
+  pointer-events:none
+}
+.final-urgency{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);
+  color:rgba(255,255,255,.9);font-size:.78rem;font-weight:600;
+  padding:7px 16px;border-radius:100px;margin-bottom:24px;letter-spacing:.5px
+}
+.live-dot{width:7px;height:7px;border-radius:50%;background:#4ade80;animation:pulse 2s infinite}
+.final-h2{
+  color:#fff;font-size:clamp(2.2rem,4vw,3.6rem);margin-bottom:20px
+}
+.final-h2 em{
+  color:#fff;font-style:normal;
+  background:rgba(255,255,255,.15);border-radius:8px;padding:2px 14px
+}
+.final-sub{color:rgba(255,255,255,.65);font-size:1.05rem;line-height:1.75;max-width:640px;margin:0 auto 48px}
+
+/* Booking Form Card */
+.booking-card{
+  background:#fff;border-radius:24px;max-width:680px;margin:0 auto;
+  box-shadow:0 40px 120px rgba(5,20,60,.4);overflow:hidden
+}
+.booking-card-head{
+  background:var(--blue-mist);border-bottom:1px solid var(--line);
+  padding:28px 36px;
+}
+.booking-card-head h3{font-size:1.35rem;margin-bottom:4px;color:var(--text)}
+.booking-card-head p{color:var(--muted);font-size:.85rem}
+.booking-card-body{padding:32px 36px}
+.bform-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.bform-field{margin-bottom:16px}
+.bform-field label{
+  display:block;font-size:.72rem;font-weight:700;letter-spacing:.5px;
+  text-transform:uppercase;color:var(--muted);margin-bottom:6px
+}
+.bform-field input,.bform-field select,.bform-field textarea{
+  width:100%;padding:12px 16px;border:1.5px solid var(--line);
+  border-radius:8px;font-family:"SF Pro Text",-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;font-size:.9rem;
+  outline:none;transition:border-color .2s;color:var(--text);background:#fff
+}
+.bform-field input:focus,.bform-field select:focus,.bform-field textarea:focus{border-color:var(--blue)}
+.bform-field textarea{resize:vertical;min-height:72px}
+.bform-submit{
+  width:100%;padding:16px;background:var(--blue);color:#fff;
+  border:none;border-radius:10px;font-size:1.05rem;font-weight:700;
+  cursor:pointer;font-family:"SF Pro Text",-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;transition:all .2s;
+  display:flex;align-items:center;justify-content:center;gap:10px
+}
+.bform-submit:hover{background:var(--blue-dark);transform:translateY(-1px);box-shadow:0 8px 30px rgba(26,86,219,.4)}
+.bform-note{
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  color:var(--muted);font-size:.75rem;margin-top:12px;
+  flex-wrap:wrap
+}
+.bform-note span{display:flex;align-items:center;gap:4px}
+
+.booking-success{
+  display:none;padding:56px 36px;text-align:center
+}
+.bs-icon{
+  width:72px;height:72px;border-radius:50%;background:var(--blue-pale);
+  color:var(--blue);display:flex;align-items:center;justify-content:center;
+  font-size:2.2rem;margin:0 auto 20px
+}
+.booking-success h3{font-size:1.6rem;margin-bottom:10px}
+.booking-success p{color:var(--muted);line-height:1.7;font-size:.93rem}
+.booking-success .call-link{color:var(--blue);font-weight:700;font-size:1.1rem}
+
+.final-reassure{
+  display:flex;flex-wrap:wrap;justify-content:center;gap:18px;margin-top:32px
+}
+.reassure-item{
+  display:flex;align-items:center;gap:7px;
+  color:rgba(255,255,255,.6);font-size:.8rem;font-weight:500
+}
+
+/* ═══════════════════════════════════════════
+   FOOTER
+═══════════════════════════════════════════ */
+footer{
+  background:#060f22;padding:56px 5% 28px;
+  color:rgba(255,255,255,.4)
+}
+.footer-inner{
+  max-width:1160px;margin:0 auto;
+  display:grid;grid-template-columns:2fr 1fr 1fr 1.4fr;
+  gap:48px;padding-bottom:40px;
+  border-bottom:1px solid rgba(255,255,255,.07)
+}
+.f-brand p{font-size:.83rem;line-height:1.7;margin:14px 0 20px}
+.f-social{display:flex;gap:8px}
+.f-soc{
+  width:34px;height:34px;border-radius:7px;
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);
+  display:flex;align-items:center;justify-content:center;
+  color:rgba(255,255,255,.45);font-size:.8rem;text-decoration:none;transition:all .2s
+}
+.f-soc:hover{background:var(--blue);color:#fff;border-color:var(--blue)}
+.f-col h5{
+  color:#fff;font-family:"SF Pro Text",-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;font-weight:700;
+  font-size:.8rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:16px
+}
+.f-col ul{list-style:none}
+.f-col ul li{margin-bottom:9px}
+.f-col ul li a{color:rgba(255,255,255,.4);font-size:.83rem;text-decoration:none;transition:color .2s}
+.f-col ul li a:hover{color:var(--blue-light)}
+.f-contact-row{display:flex;gap:10px;margin-bottom:12px;align-items:flex-start}
+.f-ci{color:var(--blue-light);font-size:.85rem;margin-top:2px}
+.f-contact-row span{font-size:.83rem;line-height:1.5}
+.f-contact-row a{color:inherit;text-decoration:none}
+.footer-bottom{
+  max-width:1160px;margin:28px auto 0;
+  display:flex;justify-content:space-between;align-items:center;
+  font-size:.75rem;flex-wrap:wrap;gap:8px
+}
+
+/* ═══════════════════════════════════════════
+   STICKY BOTTOM CTA (mobile-only)
+═══════════════════════════════════════════ */
+.sticky-bottom{
+  display:none;position:fixed;bottom:0;left:0;right:0;z-index:800;
+  background:#fff;border-top:1.5px solid var(--line);
+  padding:12px 16px;gap:10px;align-items:center;
+  box-shadow:0 -8px 30px rgba(26,86,219,.12)
+}
+.sticky-phone{color:var(--blue);font-weight:700;font-size:.82rem;text-decoration:none;flex:1;white-space:nowrap}
+.sticky-cta{
+  flex:2;background:var(--blue);color:#fff;border:none;
+  padding:13px 0;border-radius:8px;font-weight:700;font-size:.88rem;
+  cursor:pointer;font-family:"SF Pro Text",-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif
+}
+
+.site-watermark{
+  padding:18px 16px 26px;
+  text-align:center;
+}
+.site-watermark span{
+  display:inline-block;
+  font-family:"SF Pro Text",-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;
+  font-size:.78rem;
+  font-weight:500;
+  letter-spacing:.02em;
+  color:rgba(107,127,163,.72);
+}
+
+/* ═══════════════════════════════════════════
+   REVEAL ANIMATIONS
+═══════════════════════════════════════════ */
+.r{opacity:0;transform:translateY(32px);transition:opacity .7s ease,transform .7s ease}
+.r.v{opacity:1;transform:translateY(0)}
+.r.d1{transition-delay:.1s}.r.d2{transition-delay:.2s}.r.d3{transition-delay:.3s}.r.d4{transition-delay:.4s}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@keyframes bounce{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(8px)}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ═══════════════════════════════════════════
+   RESPONSIVE
+═══════════════════════════════════════════ */
+@media(max-width:1024px){
+  #step1{
+    min-height:auto;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:flex-start;
+    padding:136px 24px 40px;
+  }
+  .hero-brand-lockup{
+    position:relative;
+    left:auto;
+    top:auto;
+    transform:none;
+    width:min(92vw,700px);
+    margin:0 auto 28px;
+    text-align:center;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+  }
+  .hero-brand-row{
+    display:grid;
+    grid-template-columns:auto auto;
+    align-items:center;
+    justify-content:center;
+    column-gap:.5em;
+    width:fit-content;
+    margin:0 auto;
+  }
+  .hero-brand-row img{
+    width:clamp(118px,16vw,164px);
+    transform:none;
+  }
+  .hero-brand-row h1{
+    font-size:clamp(3rem,8vw,5rem);
+    max-width:none;
+    text-align:left;
+  }
+  .hero-conversion-copy{
+    margin:14px auto 0;
+    max-width:640px;
+  }
+  .hero-actions{
+    justify-content:center;
+  }
+  .hero-video-wrap{
+    position:relative;
+    right:auto;
+    top:auto;
+    bottom:auto;
+    transform:none;
+    width:min(92vw,760px);
+    margin:0 auto;
+  }
+  .hero-video-card{
+    position:relative;
+    right:auto;
+    top:auto;
+    z-index:auto;
+    width:100%;
+    transform:none;
+  }
+  .google-reviews-layout{grid-template-columns:1fr;gap:28px}
+  .review-summary{padding:0;text-align:center;align-items:center}
+  .testi-rotator{min-height:520px}
+  .testi-track{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kb-shell{grid-template-columns:1fr;gap:24px}
+  .kb-loader-wrap{justify-content:flex-start}
+  .solution-grid,.expect-grid{grid-template-columns:1fr}
+  .solution-img-col,.expect-img-col{max-width:500px;margin:0 auto}
+  .intro-facts,.service-list{grid-template-columns:1fr 1fr}
+  .expect-float{display:none}
+  .tcard-grid{grid-template-columns:1fr 1fr}
+  .proof-big{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr 1fr}
+  .ba-showcase,.svc-grid{grid-template-columns:repeat(2,1fr)}
+  .topbar{padding:12px 5%;height:auto;gap:12px}
+}
+@media(max-width:768px){
+  #step1{
+    min-height:auto;
+    padding:122px 20px 32px;
+  }
+  .hero-brand-lockup{
+    width:min(92vw,560px);
+    margin:0 auto 24px;
+  }
+  .hero-brand-row{
+    column-gap:.5em;
+  }
+  .hero-brand-row img{
+    width:140px;
+  }
+  .hero-brand-row h1{
+    font-size:clamp(2.5rem,8.8vw,4.2rem);
+  }
+  .hero-conversion-copy{
+    margin:12px auto 0;
+    max-width:480px;
+  }
+  .hero-conversion-copy p{
+    font-size:1rem;
+    line-height:1.56;
+  }
+  .hero-actions{
+    justify-content:center;
+    gap:12px;
+    margin-top:18px;
+  }
+  .hero-action{
+    min-width:0;
+    width:min(100%,320px);
+  }
+  .hero-video-wrap{
+    width:min(92vw,620px);
+  }
+  .hero-video-card{width:100%}
+  .hero-sound-cue{font-size:.72rem}
+  #heroTestimonials{padding:72px 5% 0}
+  .review-summary-stars{font-size:2.8rem}
+  .google-wordmark{font-size:1.85rem}
+  .testi-rotator{min-height:unset}
+  .testi-track{grid-template-columns:1fr;position:relative!important;inset:auto;opacity:1!important;transform:none!important}
+  .bgblue.rot-left,.bgblue.rot-center,.bgblue.rot-right{transform:none}
+  .bgblue,.card{min-height:auto;height:auto}
+  #knowledgeBase{padding:96px 5% 84px}
+  .kb-grid{grid-template-columns:1fr}
+  .loader-shell{min-height:220px}
+  .funnel-step{padding:90px 5% 64px}
+  #step2{
+    min-height:auto;
+    padding-top:90px;
+    padding-bottom:64px
+  }
+  #step7{padding-top:72px;padding-bottom:64px}
+  .progress-rail{display:none}
+  .pain-cards,.svc-grid,.ba-showcase,.tcard-grid,.bform-row,.stats-row{grid-template-columns:1fr}
+  .intro-facts,.service-list{grid-template-columns:1fr}
+  .hiw-track::before{left:36px}
+  .hiw-step{grid-template-columns:72px 1fr}
+  .hiw-circle{width:72px;height:72px;font-size:1.6rem}
+  .pain-cta-bridge{flex-direction:column;text-align:center}
+  .proof-big{padding:24px}
+  .footer-inner{grid-template-columns:1fr}
+  .sticky-bottom{display:flex}
+  .booking-card-body,.booking-card-head{padding:22px 20px}
+  .tb-phone{display:none}
+  .tb-right{width:100%;justify-content:flex-end}
+  .tb-cta{width:100%}
+  .proof-big,.pain-cta-bridge,.svc-cta{padding:24px 20px}
+  .footer-bottom{flex-direction:column;text-align:center}
+  .image-badge-stack{position:static;margin-top:18px}
+  .ba-modal{padding:18px 12px}
+  .ba-modal__grid{grid-template-columns:1fr}
+  .ba-modal__dialog{max-height:90vh;border-radius:24px}
+  .ba-modal__visual{padding:18px}
+  .ba-modal__hero{aspect-ratio:4/3}
+  .ba-modal__filmstrip{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ba-modal__copy{padding:24px 20px 24px}
+  .ba-modal__actions{flex-direction:column}
+  .ba-modal__btn{width:100%}
+  .step2-bg{
+    top:0;
+    height:100%;
+    margin-bottom:0;
+    position:absolute;
+    inset:0
+  }
+}
+@media(max-width:560px){
+  .loader{scale:.64;translate:-6px -18px}
+  .kb-title{font-size:clamp(1.8rem,10vw,2.5rem)}
+  .kb-sub{font-size:.96rem}
+  .hero-h1,.final-h2{font-size:clamp(2rem,12vw,2.8rem)}
+  .hero-sub,.final-sub,.proof-head p,.services-intro p,.hiw-head p,.ba-head p,.faq-head p{font-size:.96rem}
+  .topbar{padding:10px 16px}
+  .tb-name{font-size:.95rem}
+  .tb-sub{letter-spacing:1px}
+  #step1{
+    min-height:auto;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:flex-start;
+    padding:120px 16px 28px;
+  }
+  .hero-media img{width:100%;height:100%}
+  .hero-brand-lockup{
+    position:relative;
+    left:auto;
+    top:auto;
+    transform:none;
+    text-align:center;
+    width:min(92vw,520px);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    margin:0 auto 24px;
+  }
+  .hero-brand-row{
+    display:grid;
+    grid-template-columns:auto auto;
+    align-items:center;
+    justify-content:center;
+    column-gap:.5em;
+    width:fit-content;
+    margin:0 auto;
+  }
+  .hero-brand-row img{
+    width:108px;
+    transform:none;
+  }
+  .hero-brand-row h1{
+    font-size:clamp(2.1rem,10.8vw,3.3rem);
+    max-width:none;
+    text-align:left;
+  }
+  .hero-conversion-copy{
+    margin:10px auto 0;
+    max-width:420px;
+  }
+  .hero-conversion-copy p{
+    font-size:.95rem;
+    line-height:1.5;
+  }
+  .hero-actions{
+    justify-content:center;
+    gap:10px;
+    margin-top:18px;
+  }
+  .hero-action{
+    min-height:48px;
+    min-width:0;
+    width:100%;
+    padding:14px 18px;
+    font-size:.88rem;
+    touch-action:manipulation
+  }
+  .hero-video-wrap{
+    position:relative;
+    right:auto;
+    top:auto;
+    bottom:auto;
+    transform:none;
+    width:min(92vw,500px);
+    gap:10px;
+    margin:0 auto;
+  }
+  .hero-video-card{
+    width:100%;
+    border-radius:16px;
+  }
+  .hero-sound-cue{font-size:.68rem;letter-spacing:.07em}
+  .hero-sound-arrow{font-size:1rem}
+  .vsl-play,.play-btn{width:68px;height:68px}
+  .solution-img,.expect-img{height:360px}
+  .solution-img.portrait-frame{height:520px}
+  .ba-split{height:180px}
+  .sticky-bottom{padding:10px 12px}
+  .sticky-phone{font-size:.78rem}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .step2-bg{
+    top:0;
+    height:100%;
+    margin-bottom:0;
+    position:absolute;
+    inset:0
+  }
+  .r{opacity:1;transform:none}
+  .hero-media img{animation:none;transform:translate3d(-50%,-50%,0)}
+}
+</style>
+</head>
+<body>
+
+<!-- ══════════════════════ TOP BAR ══════════════════════ -->
+<header class="topbar" id="topbar">
+  <a class="tb-logo" href="#">
+    <img class="tb-icon" src="assets/images/Hat%20Logo.webp" alt="Honest Roofers logo">
+    <div>
+      <div class="tb-name">Honest Roofers</div>
+      <div class="tb-sub">Veteran-Owned · Myrtle Beach, SC</div>
+    </div>
+  </a>
+  <div class="tb-right">
+    <a class="tb-phone" href="tel:8434559044">📞 (843) 455-9044</a>
+    <button class="tb-cta" onclick="goToBooking()">Book Free Inspection</button>
+  </div>
+</header>
+
+<!-- ══════════════════════ PROGRESS RAIL ══════════════════════ -->
+<nav class="progress-rail" id="progressRail">
+  <div class="rail-dot" data-target="step1" onclick="scrollToStep('step1')" tabindex="0" role="button" aria-label="Go to Watch Our Story"><div class="rail-tooltip">Watch Our Story</div></div>
+  <div class="rail-line"></div>
+  <div class="rail-dot" data-target="step7" onclick="scrollToStep('step7')" tabindex="0" role="button" aria-label="Go to Before and After"><div class="rail-tooltip">Before & After</div></div>
+  <div class="rail-line"></div>
+  <div class="rail-dot" data-target="step4" onclick="scrollToStep('step4')" tabindex="0" role="button" aria-label="Go to Real Reviews"><div class="rail-tooltip">Real Reviews</div></div>
+  <div class="rail-line"></div>
+  <div class="rail-dot" data-target="step6" onclick="scrollToStep('step6')" tabindex="0" role="button" aria-label="Go to How It Works"><div class="rail-tooltip">How It Works</div></div>
+  <div class="rail-line"></div>
+  <div class="rail-dot" data-target="step2" onclick="scrollToStep('step2')" tabindex="0" role="button" aria-label="Go to The Problem"><div class="rail-tooltip">The Problem</div></div>
+  <div class="rail-line"></div>
+  <div class="rail-dot" data-target="step5" onclick="scrollToStep('step5')" tabindex="0" role="button" aria-label="Go to Services"><div class="rail-tooltip">Services</div></div>
+</nav>
+
+<!-- ══════════════════════════════════════════════════════
+     STEP 1 — VSL HERO
+══════════════════════════════════════════════════════ -->
+<section class="funnel-step" id="step1" data-step="1">
+  <div class="hero-media" aria-hidden="true">
+    <img
+      src="assets/ChatGPT%20Image%20Apr%2023,%202026,%2010_49_30%20AM.webp"
+      alt=""
+      decoding="async"
+      fetchpriority="high"
+	    >
+	  </div>
+	  <div class="hero-black-overlay" aria-hidden="true"></div>
+		  <div class="hero-brand-lockup">
+    <div class="hero-brand-row">
+      <img src="assets/images/Hat%20Logo.webp" alt="Honest Roofers logo">
+      <h1>Honest <span class="roof-blue">Roof</span>ers</h1>
+    </div>
+    <div class="hero-conversion-copy">
+      <p>Protect your home with expert roofing done right the first time—without the stress, shortcuts, or guesswork.</p>
+      <div class="hero-actions">
+        <a class="hero-action hero-action--primary" href="honest-roofers-booking.html">Book My Free Roof Inspection</a>
+        <button class="hero-action hero-action--secondary" type="button" onclick="scrollToStep('step7')">See Our Work</button>
+      </div>
+    </div>
+  </div>
+  <div class="hero-video-wrap">
+    <div class="hero-video-card">
+      <video id="heroFeatureVideo" autoplay loop muted playsinline webkit-playsinline preload="auto" aria-label="Click to mute or unmute hero video">
+        <source src="assets/videos/video.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="hero-sound-cue" aria-hidden="true">
+      <span class="hero-sound-arrow">↑</span>
+      <span class="hero-sound-text">Click for Sound</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════
+     HERO TESTIMONIALS
+══════════════════════════════════════════════════════ -->
+<section id="heroTestimonials">
+  <div class="google-reviews-layout r">
+    <div class="review-summary">
+      <div class="review-summary-kicker">Excellent</div>
+      <div class="review-summary-stars" aria-hidden="true">★★★★★</div>
+      <div class="review-summary-meta">Based on <strong>4 reviews</strong></div>
+      <div class="google-wordmark" aria-label="Google">
+        <span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span>
+      </div>
+    </div>
+    <div class="reviews-stage">
+      <div class="testi-rotator d2" id="heroTestiRotator" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════
+     STEP 7 — BEFORE & AFTER
+══════════════════════════════════════════════════════ -->
+<section class="funnel-step" id="step7" data-step="7">
+  <div class="step-inner wide">
+    <div class="ba-head r">
+      <div class="step-tag" style="margin:0 auto 16px;"><div class="step-tag-num">7</div>Proof of Work</div>
+      <h2>Before & After — Our Work Speaks</h2>
+      <p>Real projects completed right here in the Grand Strand. Every roof we touch is a reflection of our standards.</p>
+    </div>
+    <div class="ba-showcase">
+      <div class="ba-tile r d1">
+        <div class="ba-split">
+          <div class="ba-img"><span class="ba-lbl">Before</span><img src="assets/images/before-honest-roofers-myrtle-beach.webp" alt="Before roof condition in Myrtle Beach"></div>
+          <div class="ba-img"><span class="ba-lbl after">After</span><img src="assets/images/honest-roofers-myrtle-beach-done.webp" alt="Completed roof project in Myrtle Beach"></div>
+          <div class="ba-divider-line"></div>
+          <div class="ba-divider-circle">⇄</div>
+        </div>
+        <div class="ba-info">
+          <div class="ba-info-top">
+            <h4>Full Asphalt Shingle Replacement</h4>
+            <span class="ba-tag">1 Day Build</span>
+          </div>
+          <p>Myrtle Beach storm restoration with a clean tear-off, replacement install, and a tighter finished look from curb to ridge.</p>
+        </div>
+      </div>
+      <div class="ba-tile r d2">
+        <div class="ba-split">
+          <div class="ba-img"><span class="ba-lbl">Before</span><img src="assets/images/before-myrtle-beach.webp" alt="Roof before replacement"></div>
+          <div class="ba-img"><span class="ba-lbl after">After</span><img src="assets/images/roof-myrtle-beach.webp" alt="Roof after replacement"></div>
+          <div class="ba-divider-line"></div>
+          <div class="ba-divider-circle">⇄</div>
+        </div>
+        <div class="ba-info">
+          <div class="ba-info-top">
+            <h4>Residential Roof Upgrade</h4>
+            <span class="ba-tag">Clean Finish</span>
+          </div>
+          <p>Sharper roofline, cleaner exterior presentation, and a more polished finished system suited for long-term protection.</p>
+        </div>
+      </div>
+      <div class="ba-tile r d3">
+        <div class="ba-split">
+          <div class="ba-img"><span class="ba-lbl">Before</span><img src="assets/images/roof-myrtle-beach (1).webp" alt="Roof before project completion"></div>
+          <div class="ba-img"><span class="ba-lbl after">After</span><img src="assets/images/roofers-myrtle-beach.webp" alt="Crew and completed roofing work"></div>
+          <div class="ba-divider-line"></div>
+          <div class="ba-divider-circle">⇄</div>
+        </div>
+        <div class="ba-info">
+          <div class="ba-info-top">
+            <h4>Project Walkthrough</h4>
+            <span class="ba-tag">Crew On Site</span>
+          </div>
+          <p>A real look at active roofing work and the final outcome, shown the way homeowners actually experience it on site.</p>
+        </div>
+      </div>
+    </div>
+    <div class="ba-cta-wrap r">
+      <button class="animated-button" onclick="openBeforeAfterModal()">
+        <svg viewBox="0 0 24 24" class="arr-2" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path>
+        </svg>
+        <span class="text">View Our Work</span>
+        <span class="circle"></span>
+        <svg viewBox="0 0 24 24" class="arr-1" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path>
+        </svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════
+     STEP 4 — SOCIAL PROOF
+══════════════════════════════════════════════════════ -->
+<section class="funnel-step" id="step4" data-step="4">
+  <div class="step-inner wide">
+    <div class="proof-head r">
+      <div class="step-tag" style="margin:0 auto 16px;"><div class="step-tag-num">4</div>Real Homeowners</div>
+      <h2>When Your Roof Needs Attention — We’re Already Nearby</h2>
+    </div>
+    <div class="proof-big r">
+      <div class="proof-big-image">
+        <img src="assets/images/honestroofers-areas.webp" alt="Honest Roofers service areas">
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ba-modal" id="beforeAfterModal" aria-hidden="true">
+  <div class="ba-modal__backdrop" onclick="closeBeforeAfterModal()" aria-hidden="true"></div>
+  <div class="ba-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="beforeAfterModalTitle">
+    <button class="ba-modal__close" type="button" aria-label="Close work gallery" onclick="closeBeforeAfterModal()">×</button>
+    <div class="ba-modal__grid">
+      <div class="ba-modal__visual">
+        <div class="ba-modal__hero">
+          <button class="ba-modal__nav ba-modal__nav--prev" type="button" aria-label="Previous image" onclick="changeBeforeAfterSlide(-1)">‹</button>
+          <img id="baModalImage" src="assets/images/Jeremy-Coleman.webp" alt="Honest Roofers project image">
+          <span class="ba-modal__stage-label" id="baModalStageLabel">Project Gallery</span>
+          <button class="ba-modal__nav ba-modal__nav--next" type="button" aria-label="Next image" onclick="changeBeforeAfterSlide(1)">›</button>
+        </div>
+        <div class="ba-modal__filmstrip" id="baModalFilmstrip"></div>
+      </div>
+      <div class="ba-modal__copy">
+        <span class="ba-modal__eyebrow">Proof of Work</span>
+        <div class="ba-modal__counter" id="beforeAfterModalCounter">1 / 1</div>
+        <h3 id="beforeAfterModalTitle">Honest Roofers Project Gallery</h3>
+        <p id="beforeAfterModalText">A focused gallery of real project photos, brand assets, and field work imagery presented in a cleaner portfolio-style popup.</p>
+        <div class="ba-modal__facts">
+          <div class="ba-modal__fact"><span class="ba-modal__fact-dot"></span><span id="beforeAfterModalLocation">Myrtle Beach area project</span></div>
+          <div class="ba-modal__fact"><span class="ba-modal__fact-dot"></span><span id="beforeAfterModalTheme">Residential roofing work</span></div>
+          <div class="ba-modal__fact"><span class="ba-modal__fact-dot"></span><span id="beforeAfterModalFocus">Clean installation, careful detail work, and a finished roof built for coastal weather.</span></div>
+        </div>
+        <div class="ba-modal__actions">
+          <button class="ba-modal__btn ba-modal__btn--primary" type="button" onclick="goToBooking()">Book Free Inspection</button>
+          <button class="ba-modal__btn ba-modal__btn--ghost" type="button" onclick="closeBeforeAfterModal()">Close Gallery</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════
+     STEP 6 — HOW IT WORKS
+══════════════════════════════════════════════════════ -->
+<section class="funnel-step" id="step6" data-step="6">
+  <div class="step-inner">
+    <div class="hiw-head r">
+      <div class="step-tag" style="margin:0 auto 16px;"><div class="step-tag-num">6</div>Simple Process</div>
+      <h2>Three Steps. Zero Stress.</h2>
+      <p>We've designed this to be as easy as possible. No long forms, no back-and-forth, no waiting around. Here's exactly what happens when you book.</p>
+    </div>
+    <div class="hiw-track">
+      <div class="hiw-step r">
+        <div class="hiw-num-col"><div class="hiw-circle">1</div></div>
+        <div class="hiw-content">
+          <h3>You Fill In 4 Quick Fields</h3>
+          <p>Name, phone, address, and what's going on. Takes about 60 seconds. Jeremy personally reviews every submission and calls you back within a few hours to confirm a time that works for you.</p>
+          <div class="hiw-badge">⚡ Same-day response guaranteed</div>
+        </div>
+      </div>
+      <div class="hiw-step r d1">
+        <div class="hiw-num-col"><div class="hiw-circle">2</div></div>
+        <div class="hiw-content">
+          <h3>We Inspect. We Photograph. We Explain.</h3>
+          <p>Jeremy climbs up and takes photos of everything — good and bad. Then he sits down with you and shows you exactly what he found. If your roof is fine, you'll hear "you're good for another X years." If repairs are needed, you get an itemized written quote. Zero pressure, zero sales pitch.</p>
+          <div class="hiw-badge">📸 Full photo documentation included</div>
+        </div>
+      </div>
+      <div class="hiw-step r d2">
+        <div class="hiw-num-col"><div class="hiw-circle">3</div></div>
+        <div class="hiw-content">
+          <h3>You Decide. We Respect That.</h3>
+          <p>Want to move forward? Great — we'll schedule the work. Want to think about it? No problem — we'll never chase you with follow-up calls. Need to check with your spouse or insurance company first? Take your time. Your decision, your timeline, always.</p>
+          <div class="hiw-badge">🤝 No pushy follow-ups, ever</div>
+        </div>
+      </div>
+    </div>
+    <div class="hiw-cta-center r">
+      <button class="btn-blue" style="font-size:1.05rem;padding:17px 44px;" onclick="goToBooking()">
+        Start Step 1 — Book My Free Inspection
+      </button>
+      <p>⚡ Limited slots available this week in Myrtle Beach</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════
+     STEP 2 — THE PROBLEM
+══════════════════════════════════════════════════════ -->
+<section class="funnel-step" id="step2" data-step="2">
+  <div class="step2-bg-wrap" aria-hidden="true">
+    <div class="step2-bg"></div>
+  </div>
+  <div class="step-inner wide">
+    <div class="problem-intro r">
+      <div class="step-tag"><div class="step-tag-num">2</div>Sound Familiar?</div>
+      <h2>Most Homeowners Are Scared to<br>Call a Roofing Contractor</h2>
+      <p>And honestly? They should be. The roofing industry is full of high-pressure salespeople, inflated quotes, and contractors who "find problems" that don't exist. Here's what we hear every single day:</p>
+    </div>
+    <div class="pain-cards">
+      <div class="pain-card r d1">
+        <div class="pain-emoji">😰</div>
+        <h3>"The last contractor quoted me $18,000 and I didn't even know if I actually needed a new roof."</h3>
+        <p>Quotes without honesty are just guesses dressed up to sound official. You deserve to know the truth first.</p>
+      </div>
+      <div class="pain-card r d2">
+        <div class="pain-emoji">🤥</div>
+        <h3>"Three different roofers, three completely different assessments. How do I know who to trust?"</h3>
+        <p>When everyone has something to sell, the truth gets buried. You need someone whose reputation depends on honesty.</p>
+      </div>
+      <div class="pain-card r d3">
+        <div class="pain-emoji">🌧️</div>
+        <h3>"After the storm, my insurance company and the contractor kept pointing fingers at each other."</h3>
+        <p>Storm claims are stressful enough without getting caught between two parties who won't give you straight answers.</p>
+      </div>
+    </div>
+    <div class="pain-cta-bridge r">
+      <div class="bridge-text">
+        <h3>There's a Different Way to Do This.</h3>
+        <p>What if a roofer actually told you the truth — even if it meant losing a sale? That's exactly how we built Honest Roofers MB.</p>
+      </div>
+      <button class="btn-white" onclick="goToBooking()">See How We're Different →</button>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════
+     STEP 5 — SERVICES
+══════════════════════════════════════════════════════ -->
+<section class="funnel-step" id="step5" data-step="5">
+  <div class="step-inner wide">
+    <div class="services-intro r">
+      <div class="step-tag" style="margin:0 auto 16px;"><div class="step-tag-num">5</div>What We Do</div>
+      <h2>Every Roofing Service You'll Ever Need</h2>
+      <p>From a quick repair to a full replacement — we handle it all with the same honest, no-pressure approach.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-card r d1"><div class="svc-icon">🔧</div><h3>Roof Repair</h3><p>We fix only what's broken — leaks, missing shingles, flashing, or damaged areas. Never upselling to a full replacement unless truly necessary.</p></div>
+      <div class="svc-card r d2"><div class="svc-icon">🏠</div><h3>Full Roof Replacement</h3><p>When it's time for a new roof, we make it seamless. Quality materials, expert installation, clean site, fair price.</p></div>
+      <div class="svc-card r d3"><div class="svc-icon">⬛</div><h3>Asphalt Shingles</h3><p>Durable, affordable, and beautiful. Available in dozens of styles and colors to match your home perfectly.</p></div>
+      <div class="svc-card r d1"><div class="svc-icon">🔩</div><h3>Metal Roofing</h3><p>Built to handle South Carolina heat. Metal roofs last 40–70 years and save you money on energy year after year.</p></div>
+      <div class="svc-card r d2"><div class="svc-icon">⬜</div><h3>EPDM Flat Roofing</h3><p>Expert flat roof installation and repair using commercial-grade EPDM. Built for Myrtle Beach weather.</p></div>
+      <div class="svc-card r d3"><div class="svc-icon">🪟</div><h3>Skylight Install & Repair</h3><p>Bring natural light in without the leaks. Watertight installation and precise repair by experienced technicians.</p></div>
+      <div class="svc-card r d1"><div class="svc-icon">🌧️</div><h3>Gutter Installation & Repair</h3><p>Seamless gutters that protect your foundation and look great. Installation, cleaning, and repair all included.</p></div>
+      <div class="svc-card r d2"><div class="svc-icon">🌪️</div><h3>Storm Damage & Insurance Help</h3><p>We document everything and fight your insurance claim for you. Hundreds of Myrtle Beach homeowners helped — at no extra charge.</p></div>
+      <div class="svc-card r d3"><div class="svc-icon">🚨</div><h3>Emergency Tarping</h3><p>Storm hit tonight? We deploy emergency tarping fast to protect your home from further water damage. Call us anytime.</p></div>
+    </div>
+    <div class="svc-cta r">
+      <p>Not sure which service you need? That's what the free inspection is for. We'll tell you exactly what's going on — and what, if anything, needs to be done.</p>
+      <button class="btn-blue" onclick="goToBooking()">🔍 Book My Free Inspection</button>
+    </div>
+  </div>
+</section>
+
+<div class="site-watermark" aria-label="Site credit">
+  <span>Built By Nexus Luma Copyright 2026</span>
+</div>
+
+<!-- ═══════════════════ SCRIPTS ═══════════════════ -->
+<script>
+const sectionTargets = ['step1','step7','step4','step6','step2','step5'];
+let activeSectionTarget = sectionTargets[0];
+const beforeAfterGalleryImages = [
+  {
+    src: 'assets/images/1-Bedroom-Suite-with-Kitchen-Oceanfront-working-on-a-roof.webp',
+    title: 'Oceanfront Roof Work',
+    detail: 'A coastal roof project with the crew working high above the property, focused on clean alignment and safe, steady installation.',
+    location: 'Myrtle Beach oceanfront',
+    theme: 'Coastal residential roofing',
+    focus: 'Work staged carefully around an elevated home with attention to weather exposure and curb appeal.'
+  },
+  {
+    src: 'assets/images/Jeremy-Coleman.webp',
+    title: 'Field-Ready Roofing Professional',
+    detail: 'A working view of the person behind the inspection process, focused on the jobsite and prepared to evaluate the roof clearly.',
+    location: 'Grand Strand service area',
+    theme: 'On-site roofing expertise',
+    focus: 'Professional field presence, practical assessment, and a no-pressure conversation about what the roof needs.',
+    position: 'center top'
+  },
+  {
+    src: 'assets/images/before-honest-roofers-myrtle-beach.webp',
+    title: 'Before: Weathered Shingle Roof',
+    detail: 'The starting point before replacement: an aging shingle system ready for a cleaner, tighter, more dependable roof.',
+    location: 'Myrtle Beach, SC',
+    theme: 'Pre-replacement condition',
+    focus: 'Documenting the roof clearly before recommending the right next step.'
+  },
+  {
+    src: 'assets/images/before-myrtle-beach.webp',
+    title: 'Before: Roofline Assessment',
+    detail: 'A pre-work view showing the existing roof condition and exterior lines before the upgrade begins.',
+    location: 'Myrtle Beach, SC',
+    theme: 'Initial project review',
+    focus: 'Checking roof shape, visible wear, and the details that affect the final installation.'
+  },
+  {
+    src: 'assets/images/crew-working-honest-roofers.webp',
+    title: 'Crew in Progress',
+    detail: 'The crew moving through active roof work with the jobsite organized and the installation underway.',
+    location: 'Local residential project',
+    theme: 'Active build day',
+    focus: 'Coordinated field work, clean staging, and steady progress across the roof.'
+  },
+  {
+    src: 'assets/images/honest-roofers-a2-1200x900.webp',
+    title: 'Finished Roof Detail',
+    detail: 'A completed roof view showing the kind of clean shingle layout and finished presentation homeowners expect.',
+    location: 'Grand Strand area',
+    theme: 'Completed installation',
+    focus: 'Consistent shingle lines, tidy edges, and a finished roof that looks right from the street.'
+  },
+  {
+    src: 'assets/images/honest-roofers-b2-1200x900.webp',
+    title: 'Clean Completed Exterior',
+    detail: 'A polished exterior after roofing work, with the finished system complementing the home instead of overpowering it.',
+    location: 'Residential roofing project',
+    theme: 'After-work curb appeal',
+    focus: 'A clean visual finish paired with practical long-term protection.'
+  },
+  {
+    src: 'assets/images/honest-roofers-myrtle-beach-done.webp',
+    title: 'After: Myrtle Beach Replacement',
+    detail: 'The finished result after replacement work: sharper lines, a refreshed roof surface, and a cleaner overall profile.',
+    location: 'Myrtle Beach, SC',
+    theme: 'Completed roof replacement',
+    focus: 'A completed system built to improve both protection and curb appeal.'
+  },
+  {
+    src: 'assets/images/honest-roofers-myrtle-beach-lawn-sign.webp',
+    title: 'Job Complete Sign-Off',
+    detail: 'The Honest Roofers sign in the yard marks a finished project and a homeowner who knows who stood behind the work.',
+    location: 'Myrtle Beach area',
+    theme: 'Project completion',
+    focus: 'Clean jobsite wrap-up, visible accountability, and pride in the finished work.'
+  },
+  {
+    src: 'assets/images/honest-roofers-truck.webp',
+    title: 'Ready for the Next Roof',
+    detail: 'A branded truck on site, equipped for inspections, repairs, and replacement work across the Grand Strand.',
+    location: 'Grand Strand service route',
+    theme: 'Local roofing response',
+    focus: 'Prepared crews, local presence, and easy identification when we arrive.'
+  },
+  {
+    src: 'assets/images/jeremy-coleman-roof-myrtle-beach.webp',
+    title: 'On-Roof Project Review',
+    detail: 'A field view from the roof, where details like decking, flashing, and shingle alignment get checked up close.',
+    location: 'Myrtle Beach, SC',
+    theme: 'Hands-on roof review',
+    focus: 'Inspecting the details that homeowners cannot see from the ground.'
+  },
+  {
+    src: 'assets/images/coastal-home-protection.webp',
+    title: 'Coastal Home Protection',
+    detail: 'A coastal home view that reflects the kind of weather exposure Myrtle Beach roofs need to withstand.',
+    location: 'Coastal South Carolina',
+    theme: 'Coastal roof durability',
+    focus: 'Roofing choices that account for sun, salt air, wind, and storm season.'
+  },
+  {
+    src: 'assets/images/roof-myrtle-beach (1).webp',
+    title: 'Before: Active Project Setup',
+    detail: 'A project-stage view before the final transformation, showing the work area as the roof moves toward completion.',
+    location: 'Myrtle Beach, SC',
+    theme: 'In-progress preparation',
+    focus: 'Careful setup before the final roof surface and detail work are complete.'
+  },
+  {
+    src: 'assets/images/roof-myrtle-beach.webp',
+    title: 'After: Finished Roofline',
+    detail: 'A finished roof with a cleaner line and stronger visual finish, giving the home a more complete exterior profile.',
+    location: 'Myrtle Beach, SC',
+    theme: 'Finished roof upgrade',
+    focus: 'Sharper roofline, cleaner presentation, and reliable coverage.'
+  },
+  {
+    src: 'assets/images/roofers-myrtle-beach.webp',
+    title: 'Crew and Completed Work',
+    detail: 'A real on-site view of the team and finished roofing work, showing the people behind the final result.',
+    location: 'Myrtle Beach, SC',
+    theme: 'Crew workmanship',
+    focus: 'The finished roof and the crew responsible for getting it done right.'
+  },
+  {
+    src: 'assets/images/working-on-roof-honest-roofers-myrtle-beach.webp',
+    title: 'Detail Work on the Roof',
+    detail: 'Close-up active roof work where the small details matter: placement, alignment, and a clean finished system.',
+    location: 'Myrtle Beach, SC',
+    theme: 'Hands-on installation',
+    focus: 'Careful craftsmanship at the roof level, where long-term performance is decided.'
+  }
+];
+const heroTestimonials = [
+  {
+    quote: "If you guys need an honest roofer in Myrtle Beach, this roofing company is the one. Jeremy and his team were straightforward, easy to talk to, and didn’t try to upsell us into anything we didn’t need.",
+    name: "David Brennan",
+    location: "Myrtle Beach, SC",
+    timeAgo: "1 year ago",
+    avatarColor: "#b43232"
+  },
+  {
+    quote: "Honest Roofer is a perfect name for their company. The owner Jeremy is personable, direct, and very clear about what needed to be done and what did not. That kind of honesty is rare.",
+    name: "Peter Strouse",
+    location: "Surfside Beach, SC",
+    timeAgo: "2 years ago",
+    avatarColor: "#3b82f6"
+  },
+  {
+    quote: "Professional, on time, easy to speak with, no pressure. The job was completed exactly how it was explained to us and Jeremy made the entire process feel simple and honest from start to finish.",
+    name: "John Taylor",
+    location: "Conway, SC",
+    timeAgo: "2 years ago",
+    avatarColor: "#c75a28"
+  },
+  {
+    quote: "We had storm damage and expected the usual runaround. Instead, Jeremy walked us through the insurance side, explained the roof condition clearly, and gave us space to make the decision without any pressure.",
+    name: "Lisa Morgan",
+    location: "North Myrtle Beach, SC",
+    timeAgo: "8 months ago",
+    avatarColor: "#8b5cf6"
+  },
+  {
+    quote: "The inspection was detailed and calm. We got photos, a real explanation, and a clear proposal. Nobody pushed us and nobody tried to create urgency where there wasn’t any.",
+    name: "Ashley Peterson",
+    location: "Garden City, SC",
+    timeAgo: "11 months ago",
+    avatarColor: "#16a34a"
+  },
+  {
+    quote: "You can tell when a contractor is trying to help and when they are trying to close. Honest Roofers felt different from the first phone call. Clear communication, respectful crew, and no gimmicks.",
+    name: "Michael Reed",
+    location: "Murrells Inlet, SC",
+    timeAgo: "6 months ago",
+    avatarColor: "#0f766e"
+  }
+];
+let heroTestimonialIndex = 0;
+let heroTestimonialTimer = null;
+let heroTestimonialAnimating = false;
+let heroTestimonialResizeTimer = null;
+let beforeAfterGalleryIndex = 0;
+let beforeAfterGalleryTimer = null;
+const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+const mobileViewport = window.matchMedia('(max-width: 768px)');
+const topbar = document.getElementById('topbar');
+
+/* ── Reveal on scroll ── */
+function initRevealObserver() {
+  const revealEls = Array.from(document.querySelectorAll('.r'))
+    .filter(el => !el.closest('#step1'));
+  if (!revealEls.length) return;
+
+  if (!('IntersectionObserver' in window)) {
+    revealEls.forEach(el => el.classList.add('v'));
+    return;
+  }
+
+  const observer = new IntersectionObserver((entries, obs) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('v');
+      obs.unobserve(entry.target);
+    });
+  }, {
+    rootMargin: '0px 0px -12% 0px',
+    threshold: 0.08
+  });
+
+  revealEls.forEach(el => observer.observe(el));
+}
+
+function renderRailDots() {
+  document.querySelectorAll('.rail-dot').forEach(dot => {
+    const target = dot.dataset.target;
+    dot.classList.remove('active','done');
+    const currentIndex = sectionTargets.indexOf(activeSectionTarget);
+    const dotIndex = sectionTargets.indexOf(target);
+    if (target === activeSectionTarget) dot.classList.add('active');
+    else if (dotIndex > -1 && dotIndex < currentIndex) dot.classList.add('done');
+  });
+}
+
+function initSectionObserver() {
+  const sections = sectionTargets
+    .map(id => document.getElementById(id))
+    .filter(Boolean);
+
+  if (!sections.length) return;
+
+  if (!('IntersectionObserver' in window)) {
+    renderRailDots();
+    return;
+  }
+
+  const observer = new IntersectionObserver(entries => {
+    const visible = entries
+      .filter(entry => entry.isIntersecting)
+      .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+
+    if (!visible?.target?.id) return;
+    activeSectionTarget = visible.target.id;
+    renderRailDots();
+  }, {
+    rootMargin: '-38% 0px -38% 0px',
+    threshold: [0.1, 0.25, 0.45, 0.65]
+  });
+
+  sections.forEach(section => observer.observe(section));
+  renderRailDots();
+}
+
+function scrollToStep(target) {
+  const el = typeof target === 'number'
+    ? document.getElementById('step' + target)
+    : document.getElementById(target);
+  if (el) el.scrollIntoView({ behavior:'smooth', block:'start' });
+}
+function goToBooking() {
+  window.location.href = 'honest-roofers-booking.html';
+}
+
+function openBeforeAfterModal() {
+  const modal = document.getElementById('beforeAfterModal');
+  if (!modal) return;
+  beforeAfterGalleryIndex = 0;
+  renderBeforeAfterGallery();
+  modal.classList.add('is-open');
+  modal.setAttribute('aria-hidden', 'false');
+  document.body.classList.add('ba-modal-open');
+  window.clearInterval(beforeAfterGalleryTimer);
+  beforeAfterGalleryTimer = null;
+}
+
+function closeBeforeAfterModal() {
+  const modal = document.getElementById('beforeAfterModal');
+  if (!modal) return;
+  window.clearInterval(beforeAfterGalleryTimer);
+  beforeAfterGalleryTimer = null;
+  modal.classList.remove('is-open');
+  modal.setAttribute('aria-hidden', 'true');
+  document.body.classList.remove('ba-modal-open');
+}
+
+function renderBeforeAfterGallery() {
+  const heroImage = document.getElementById('baModalImage');
+  const title = document.getElementById('beforeAfterModalTitle');
+  const detail = document.getElementById('beforeAfterModalText');
+  const location = document.getElementById('beforeAfterModalLocation');
+  const theme = document.getElementById('beforeAfterModalTheme');
+  const focus = document.getElementById('beforeAfterModalFocus');
+  const counter = document.getElementById('beforeAfterModalCounter');
+  const stageLabel = document.getElementById('baModalStageLabel');
+  const filmstrip = document.getElementById('baModalFilmstrip');
+
+  if (!heroImage || !title || !detail || !location || !theme || !focus || !counter || !stageLabel || !filmstrip || !beforeAfterGalleryImages.length) return;
+
+  const currentImage = beforeAfterGalleryImages[beforeAfterGalleryIndex];
+  heroImage.src = currentImage.src;
+  heroImage.alt = currentImage.title;
+  heroImage.style.objectPosition = currentImage.position || 'center';
+  title.textContent = currentImage.title;
+  detail.textContent = currentImage.detail;
+  location.textContent = currentImage.location;
+  theme.textContent = currentImage.theme;
+  focus.textContent = currentImage.focus;
+  counter.textContent = `${beforeAfterGalleryIndex + 1} / ${beforeAfterGalleryImages.length}`;
+  stageLabel.textContent = currentImage.theme;
+
+  const thumbIndexes = [-1, 0, 1, 2].map(offset => {
+    return (beforeAfterGalleryIndex + offset + beforeAfterGalleryImages.length) % beforeAfterGalleryImages.length;
+  });
+
+  filmstrip.innerHTML = thumbIndexes.map(index => {
+    const item = beforeAfterGalleryImages[index];
+    const activeClass = index === beforeAfterGalleryIndex ? ' is-active' : '';
+    return `
+      <button class="ba-film-thumb${activeClass}" type="button" onclick="setBeforeAfterSlide(${index})" aria-label="Show ${item.title}">
+        <img src="${item.src}" alt="${item.title}" loading="lazy" decoding="async" style="object-position:${item.position || 'center'}">
+      </button>
+    `;
+  }).join('');
+}
+
+function setBeforeAfterSlide(index) {
+  if (!beforeAfterGalleryImages.length) return;
+  beforeAfterGalleryIndex = ((index % beforeAfterGalleryImages.length) + beforeAfterGalleryImages.length) % beforeAfterGalleryImages.length;
+  renderBeforeAfterGallery();
+}
+
+function changeBeforeAfterSlide(direction) {
+  if (!beforeAfterGalleryImages.length) return;
+  setBeforeAfterSlide(beforeAfterGalleryIndex + direction);
+}
+
+function getTestimonialSlice(startIndex) {
+  return Array.from({ length: 3 }, (_, offset) => {
+    return heroTestimonials[(startIndex + offset) % heroTestimonials.length];
+  });
+}
+
+function buildHeroTestimonialTrack(startIndex = 0, trackClass = 'is-live') {
+  const slotClasses = ['rot-left', 'rot-center', 'rot-right'];
+  const cards = getTestimonialSlice(startIndex).map((item, index) => {
+    const initials = item.name
+      .split(/[^A-Za-z]+/)
+      .filter(Boolean)
+      .slice(0, 2)
+      .map(part => part[0].toUpperCase())
+      .join('');
+
+    return `
+      <article class="bgblue ${slotClasses[index]}">
+        <div class="card">
+          <div class="review-card-top">
+            <div class="reviewer">
+              <div class="testi-avatar" style="background:${item.avatarColor};">${initials}</div>
+              <div class="reviewer-main">
+                <div class="testi-name">${item.name}</div>
+                <div class="testi-age">${item.timeAgo}</div>
+              </div>
+            </div>
+            <svg class="google-mark" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.55-.21-2.27H12v4.29h6.44a5.51 5.51 0 0 1-2.39 3.62v3h3.87c2.26-2.08 3.57-5.14 3.57-8.64z"/>
+              <path fill="#34A853" d="M12 24c3.24 0 5.96-1.07 7.95-2.91l-3.87-3c-1.07.72-2.45 1.15-4.08 1.15-3.14 0-5.79-2.12-6.74-4.97H1.26v3.12A12 12 0 0 0 12 24z"/>
+              <path fill="#FBBC05" d="M5.26 14.27A7.2 7.2 0 0 1 4.88 12c0-.79.14-1.56.38-2.27V6.61H1.26A12 12 0 0 0 0 12c0 1.94.46 3.78 1.26 5.39l4-3.12z"/>
+              <path fill="#EA4335" d="M12 4.77c1.76 0 3.35.61 4.59 1.8l3.44-3.44C17.95 1.09 15.23 0 12 0A12 12 0 0 0 1.26 6.61l4 3.12c.95-2.85 3.6-4.96 6.74-4.96z"/>
+            </svg>
+          </div>
+          <div class="review-stars-row">
+            <div class="testi-stars" aria-hidden="true">★★★★★</div>
+            <span class="verified-badge">✓</span>
+          </div>
+          <p class="testi-quote">${item.quote}</p>
+          <div class="testi-loc">${item.location}</div>
+          <div class="review-read">Read more</div>
+        </div>
+      </article>
+    `;
+  }).join('');
+
+  return `<div class="testi-track ${trackClass}">${cards}</div>`;
+}
+
+function renderHeroTestimonials(startIndex = 0) {
+  const rotator = document.getElementById('heroTestiRotator');
+  if (!rotator) return;
+  rotator.innerHTML = buildHeroTestimonialTrack(startIndex, 'is-live');
+}
+
+function updateHeroTestimonialHeights() {
+  const rotator = document.getElementById('heroTestiRotator');
+  if (!rotator) return;
+
+  if (mobileViewport.matches) {
+    rotator.style.removeProperty('--testi-card-height');
+    rotator.style.removeProperty('min-height');
+    return;
+  }
+
+  const measureTrack = document.createElement('div');
+  measureTrack.className = 'testi-track';
+  measureTrack.style.position = 'absolute';
+  measureTrack.style.inset = '0';
+  measureTrack.style.visibility = 'hidden';
+  measureTrack.style.pointerEvents = 'none';
+  measureTrack.style.zIndex = '-1';
+  measureTrack.innerHTML = heroTestimonials.map(item => {
+    const initials = item.name
+      .split(/[^A-Za-z]+/)
+      .filter(Boolean)
+      .slice(0, 2)
+      .map(part => part[0].toUpperCase())
+      .join('');
+
+    return `
+      <article class="bgblue rot-center">
+        <div class="card">
+          <div class="review-card-top">
+            <div class="reviewer">
+              <div class="testi-avatar" style="background:${item.avatarColor};">${initials}</div>
+              <div class="reviewer-main">
+                <div class="testi-name">${item.name}</div>
+                <div class="testi-age">${item.timeAgo}</div>
+              </div>
+            </div>
+            <svg class="google-mark" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.55-.21-2.27H12v4.29h6.44a5.51 5.51 0 0 1-2.39 3.62v3h3.87c2.26-2.08 3.57-5.14 3.57-8.64z"/>
+              <path fill="#34A853" d="M12 24c3.24 0 5.96-1.07 7.95-2.91l-3.87-3c-1.07.72-2.45 1.15-4.08 1.15-3.14 0-5.79-2.12-6.74-4.97H1.26v3.12A12 12 0 0 0 12 24z"/>
+              <path fill="#FBBC05" d="M5.26 14.27A7.2 7.2 0 0 1 4.88 12c0-.79.14-1.56.38-2.27V6.61H1.26A12 12 0 0 0 0 12c0 1.94.46 3.78 1.26 5.39l4-3.12z"/>
+              <path fill="#EA4335" d="M12 4.77c1.76 0 3.35.61 4.59 1.8l3.44-3.44C17.95 1.09 15.23 0 12 0A12 12 0 0 0 1.26 6.61l4 3.12c.95-2.85 3.6-4.96 6.74-4.96z"/>
+            </svg>
+          </div>
+          <div class="review-stars-row">
+            <div class="testi-stars" aria-hidden="true">★★★★★</div>
+            <span class="verified-badge">✓</span>
+          </div>
+          <p class="testi-quote">${item.quote}</p>
+          <div class="testi-loc">${item.location}</div>
+          <div class="review-read">Read more</div>
+        </div>
+      </article>
+    `;
+  }).join('');
+
+  rotator.appendChild(measureTrack);
+  const maxHeight = Math.max(...Array.from(measureTrack.querySelectorAll('.bgblue')).map(card => card.offsetHeight), 0);
+  measureTrack.remove();
+
+  if (!maxHeight) return;
+  rotator.style.setProperty('--testi-card-height', `${maxHeight}px`);
+  rotator.style.minHeight = `${maxHeight}px`;
+}
+
+function animateHeroTestimonials() {
+  const rotator = document.getElementById('heroTestiRotator');
+  const liveTrack = rotator?.querySelector('.testi-track.is-live');
+  if (!rotator || !liveTrack || heroTestimonialAnimating) return;
+
+  heroTestimonialAnimating = true;
+  heroTestimonialIndex = (heroTestimonialIndex + 1) % heroTestimonials.length;
+
+  if (mobileViewport.matches || prefersReducedMotion.matches) {
+    renderHeroTestimonials(heroTestimonialIndex);
+    heroTestimonialAnimating = false;
+    return;
+  }
+
+  rotator.insertAdjacentHTML('beforeend', buildHeroTestimonialTrack(heroTestimonialIndex, 'is-next'));
+
+  const nextTrack = rotator.querySelector('.testi-track.is-next');
+  if (!nextTrack) {
+    heroTestimonialAnimating = false;
+    return;
+  }
+
+  requestAnimationFrame(() => {
+    liveTrack.classList.add('anim-out');
+    nextTrack.classList.add('anim-in');
+  });
+
+  window.setTimeout(() => {
+    liveTrack.remove();
+    nextTrack.classList.remove('is-next', 'anim-in');
+    nextTrack.classList.add('is-live');
+    heroTestimonialAnimating = false;
+  }, 860);
+}
+
+function initHeroTestimonials() {
+  const rotator = document.getElementById('heroTestiRotator');
+  if (!rotator || heroTestimonials.length < 3) return;
+
+  renderHeroTestimonials(heroTestimonialIndex);
+  updateHeroTestimonialHeights();
+
+  startHeroTestimonialTimer();
+}
+
+function startHeroTestimonialTimer() {
+  if (heroTestimonialTimer || prefersReducedMotion.matches || document.hidden) return;
+  heroTestimonialTimer = window.setInterval(animateHeroTestimonials, 4200);
+}
+
+function stopHeroTestimonialTimer() {
+  window.clearInterval(heroTestimonialTimer);
+  heroTestimonialTimer = null;
+}
+
+/* ── FAQ ── */
+function toggleFaq(btn) {
+  const item = btn.parentElement;
+  const open = item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+  if (!open) item.classList.add('open');
+}
+
+function optimizeMedia() {
+  document.querySelectorAll('img').forEach(img => {
+    const inHero = img.closest('#step1');
+    img.decoding = 'async';
+    if (!inHero) img.loading = 'lazy';
+  });
+}
+
+let scrollTicking = false;
+function handleScroll() {
+  if (topbar) topbar.classList.toggle('shadow', window.scrollY > 10);
+  scrollTicking = false;
+}
+
+/* ── Booking form submit ── */
+function submitBooking() {
+  const name  = document.getElementById('bName').value.trim();
+  const phone = document.getElementById('bPhone').value.trim();
+  const addr  = document.getElementById('bAddress').value.trim();
+  if (!name || !phone) {
+    // Shake animation
+    const card = document.querySelector('.booking-card');
+    card.style.animation = 'shake .4s ease';
+    setTimeout(() => card.style.animation = '', 400);
+    alert('Please enter at least your name and phone number so Jeremy can reach you.');
+    return;
+  }
+  document.getElementById('bookingFormBody').style.display = 'none';
+  document.getElementById('bookingSuccess').style.display  = 'block';
+  // Confetti-style micro-celebration
+  celebrate();
+}
+
+function celebrate() {
+  if (prefersReducedMotion.matches) return;
+  const colors = ['#1a56db','#4175f5','#0d3d9e','#bfdbfe','#e8effe'];
+  for (let i = 0; i < 60; i++) {
+    const dot = document.createElement('div');
+    dot.style.cssText = `
+      position:fixed;width:8px;height:8px;border-radius:2px;
+      background:${colors[Math.floor(Math.random()*colors.length)]};
+      left:${Math.random()*100}vw;top:-10px;z-index:9999;
+      opacity:1;transform:rotate(${Math.random()*360}deg);
+      transition:all ${1.5+Math.random()}s ease;
+    `;
+    document.body.appendChild(dot);
+    requestAnimationFrame(() => {
+      dot.style.top = (60+Math.random()*40)+'vh';
+      dot.style.opacity = '0';
+      dot.style.transform = `rotate(${Math.random()*720}deg) translateX(${(Math.random()-.5)*200}px)`;
+    });
+    setTimeout(() => dot.remove(), 3000);
+  }
+}
+
+/* ── shake keyframe ── */
+const shakeKF = document.createElement('style');
+shakeKF.textContent = `@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}`;
+document.head.appendChild(shakeKF);
+
+window.addEventListener('scroll', () => {
+  if (scrollTicking) return;
+  scrollTicking = true;
+  requestAnimationFrame(handleScroll);
+}, { passive: true });
+
+document.querySelectorAll('.rail-dot').forEach(dot => {
+  dot.addEventListener('keydown', event => {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      scrollToStep(dot.dataset.target);
+    }
+  });
+});
+
+if (mobileViewport.matches) {
+  document.body.style.paddingBottom = '84px';
+}
+
+window.addEventListener('resize', () => {
+  clearTimeout(heroTestimonialResizeTimer);
+  heroTestimonialResizeTimer = window.setTimeout(updateHeroTestimonialHeights, 120);
+}, { passive: true });
+
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) {
+    stopHeroTestimonialTimer();
+    window.clearInterval(beforeAfterGalleryTimer);
+    beforeAfterGalleryTimer = null;
+    return;
+  }
+
+  startHeroTestimonialTimer();
+});
+
+document.addEventListener('keydown', event => {
+  const modalOpen = document.getElementById('beforeAfterModal')?.classList.contains('is-open');
+  if (event.key === 'Escape') closeBeforeAfterModal();
+  if (!modalOpen) return;
+  if (event.key === 'ArrowLeft') changeBeforeAfterSlide(-1);
+  if (event.key === 'ArrowRight') changeBeforeAfterSlide(1);
+});
+
+const heroFeatureVideo = document.getElementById('heroFeatureVideo');
+if (heroFeatureVideo) {
+  heroFeatureVideo.defaultMuted = true;
+  heroFeatureVideo.muted = true;
+  heroFeatureVideo.autoplay = true;
+  heroFeatureVideo.playsInline = true;
+  heroFeatureVideo.addEventListener('click', () => {
+    heroFeatureVideo.muted = !heroFeatureVideo.muted;
+    heroFeatureVideo.play().catch(() => {});
+  });
+  const startHeroVideo = () => heroFeatureVideo.play().catch(() => {});
+  window.addEventListener('load', startHeroVideo, { once: true });
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) startHeroVideo();
+  });
+  startHeroVideo();
+}
+
+optimizeMedia();
+initRevealObserver();
+initSectionObserver();
+initHeroTestimonials();
+handleScroll();
+</script>
+</body>
+</html>
